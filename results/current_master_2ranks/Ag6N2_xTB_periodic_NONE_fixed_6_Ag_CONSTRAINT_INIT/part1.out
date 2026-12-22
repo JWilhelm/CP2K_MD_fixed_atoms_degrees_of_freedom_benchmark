@@ -1,0 +1,3024 @@
+
+ *** WARNING in input/input_parsing.F:277 :: The specified keyword         ***
+ *** 'DO_EWALD' is deprecated and may be removed in a future version: Use  ***
+ *** SUBSYS/CELL/PERIODIC to select periodicity. DO_EWALD is retained only ***
+ *** as a debug override for the CP2K-internal xTB Ewald path.             ***
+
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             87 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               2
+ DBCSR| OMP: Current number of threads                                         1
+ DBCSR| OMP: Max number of threads                                             1
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 18:15:22.054
+ ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+ **    ****   ******    PROGRAM STARTED BY                              user
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3848814
+  **** **  *******  **  PROGRAM STARTED IN /scratch/...
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                   45d27ec517
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
+ CP2K|            nblas libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-22 13:21:41
+ CP2K| Program compiled on                                                login3
+ CP2K| Program compiled with                                  GCC version 14.3.0
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in    /scratch/...
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
+ CP2K| Input file name        /scratch/...
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                           BASIS_SET
+ GLOBAL| Potential file name                                           POTENTIAL
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                      part1
+ GLOBAL| Run type                                                             MD
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             2
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            526933628     526933628     526933628     526933628
+ MEMORY| MemFree             172527712     172527712     172527712     172527712
+ MEMORY| Buffers                   564           564           564           564
+ MEMORY| Cached               51304792      51304792      51304792      51304792
+ MEMORY| Slab                 35398604      35398604      35398604      35398604
+ MEMORY| SReclaimable         29446728      29446728      29446728      29446728
+ MEMORY| MemLikelyFree       243123932     243123932     243123932     243123932
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+
+ GENERATE|  Preliminary Number of Bonds generated:                             0
+ GENERATE|  Achieved consistency in connectivity generation.
+
+
+                  #####   #####        #          ####### ######   
+                 #     # #     #      #              #    #     #  
+                 #     # #           #    ##   ##    #    #     #  
+                 #     #  #####     #      ## ##     #    ######   
+                 #   # #       #   #        ###      #    #     #  
+                 #    #  #     #  #        ## ##     #    #     #  
+                  #### #  #####  #        ##   ##    #    ######   
+
+                                   GFN1-xTB 
+                                 Version 1.1                       
+                            J. Hutter and A. Hehn                  
+
+
+
+ TOTAL NUMBERS AND MAXIMUM NUMBERS
+
+  Total number of            - Atomic kinds:                                   2
+                             - Atoms:                                          8
+                             - Shell sets:                                    22
+                             - Shells:                                        22
+                             - Primitive Cartesian functions:                132
+                             - Cartesian basis functions:                     68
+                             - Spherical basis functions:                     62
+
+  Maximum angular momentum of the orbital basis functions:                     2
+
+
+ SCF PARAMETERS         Density guess:                                     MOPAC
+                        --------------------------------------------------------
+                        max_scf:                                            1000
+                        max_scf_history:                                       0
+                        max_diis:                                              4
+                        --------------------------------------------------------
+                        eps_scf:                                        1.00E-06
+                        eps_scf_history:                                0.00E+00
+                        eps_diis:                                       1.00E-01
+                        eps_eigval:                                     1.00E-05
+                        --------------------------------------------------------
+                        level_shift [a.u.]:                             0.000000
+                        SCF update method:                                MIXING
+                        added MOs                                        10    0
+                        --------------------------------------------------------
+                        Mixing method:                            BROYDEN_MIXING
+                                                charge density mixing in g-space
+                        --------------------------------------------------------
+                        Smear method:                                FERMI_DIRAC
+                        Electronic temperature [K]:                       5000.0
+                        Electronic temperature [a.u.]:                  1.58E-02
+                        Accuracy threshold:                             1.00E-10
+                        --------------------------------------------------------
+                        No outer SCF
+
+ MD_PAR| Molecular dynamics protocol (MD input parameters)
+ MD_PAR| Ensemble type                                                       NVE
+ MD_PAR| Number of time steps                                                 10
+ MD_PAR| Time step [fs]                                                 0.500000
+ MD_PAR| Temperature [K]                                              300.000000
+ MD_PAR| Temperature tolerance [K]                                      0.000000
+ MD_PAR| Constraints activated
+ MD_PAR| Tolerance for shake                                            0.000001
+ MD_PAR| Print MD information every                                    1 step(s)
+ MD_PAR| File type   Print frequency [steps]                          File names
+ MD_PAR| Coordinates    1000000                                  part1-pos-1.xyz
+ MD_PAR| Velocities     1000000                                  part1-vel-1.xyz
+ MD_PAR| Energies             1                                     part1-1.ener
+ MD_PAR| Dump                10                                  part1-1.restart
+
+ ROT| Rotational analysis information
+ ROT| Principal axes and moments of inertia [a.u.]
+ ROT|                           1                   2                   3
+ ROT| Eigenvalues      3.10711611325E-23   1.03461592589E+08   1.03461592589E+08
+ ROT|      x             -0.000000000000      0.707106781187      0.707106781187
+ ROT|      y             -0.000000000000      0.707106781187     -0.707106781187
+ ROT|      z             -1.000000000000     -0.000000000000      0.000000000000
+ ROT| Number of rotovibrational vectors                                        5
+ ROT| Linear molecule detected
+
+ DOF| Calculation of degrees of freedom
+ DOF| Number of atoms                                                          8
+ DOF| Number of intramolecular constraints                                    18
+ DOF| Number of intermolecular constraints                                     0
+ DOF| Invariants (translations + rotations)                                    5
+ DOF| Degrees of freedom                                                       1
+
+ DOF| Restraints information
+ DOF| Number of intramolecular restraints                                      0
+ DOF| Number of intermolecular restraints                                      0
+
+ MD_VEL| Velocities initialization
+ MD_VEL| Initial temperature [K]                                      300.000000
+ MD_VEL| COM velocity             0.0000000000     0.0000000000     0.0000000000
+ MD_VEL| COM position             9.4486306644     9.4486306644    39.2267720303
+ MD_VEL| Angular velocity        -0.0000600454    -0.0001111669     0.0000000000
+
+ Extrapolation method: initial_guess
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 38
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     1.81343470       -27.5912597531 -2.76E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     0.13254396       -29.5499677083 -1.96E+00
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     2.09590149       -29.0354844897  5.14E-01
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.04782497       -24.3916611561  4.64E+00
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.63676929       -24.0724684231  3.19E-01
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.30690743       -22.6964655903  1.38E+00
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.95959777       -23.0622633237 -3.66E-01
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.04100635       -23.9772761137 -9.15E-01
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.45308070       -24.3349429809 -3.58E-01
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.40044225       -25.0655568436 -7.31E-01
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.58555210       -24.5096596398  5.56E-01
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.92503161       -26.0008390741 -1.49E+00
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.66258646       -27.2965296922 -1.30E+00
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.14281192       -28.6425603544 -1.35E+00
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.63726880       -28.3965675805  2.46E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.36987077       -29.3425346331 -9.46E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.24389266       -29.3975111157 -5.50E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    18 Broy./Diag. 0.50E-01    0.0     0.14896455       -29.3308027746  6.67E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    19 Broy./Diag. 0.50E-01    0.0     0.11687230       -29.2765733040  5.42E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    20 Broy./Diag. 0.50E-01    0.0     0.09465955       -29.2631507898  1.34E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    21 Broy./Diag. 0.50E-01    0.0     0.06377412       -29.2822940841 -1.91E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    22 Broy./Diag. 0.50E-01    0.0     0.01841424       -29.2886645153 -6.37E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    23 Broy./Diag. 0.50E-01    0.0     0.12271503       -29.2745947944  1.41E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    24 Broy./Diag. 0.50E-01    0.0     0.12858095       -29.2791857724 -4.59E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    25 Broy./Diag. 0.50E-01    0.0     0.10599468       -29.2800303812 -8.45E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    26 Broy./Diag. 0.50E-01    0.0     0.19926725       -29.3058804609 -2.59E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    27 Broy./Diag. 0.50E-01    0.0     0.03970020       -29.3131545936 -7.27E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    28 Broy./Diag. 0.50E-01    0.0     0.03770833       -29.3069618418  6.19E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    29 Broy./Diag. 0.50E-01    0.0     0.04833509       -29.3194720948 -1.25E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    30 Broy./Diag. 0.50E-01    0.0     0.07787301       -29.3423996189 -2.29E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    31 Broy./Diag. 0.50E-01    0.0     0.00838702       -29.3558201904 -1.34E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    32 Broy./Diag. 0.50E-01    0.0     0.09235123       -29.3662884696 -1.05E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    33 Broy./Diag. 0.50E-01    0.0     0.01083654       -29.3850045297 -1.87E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    34 Broy./Diag. 0.50E-01    0.0     0.06033819       -29.3801408740  4.86E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    35 Broy./Diag. 0.50E-01    0.0     0.00891874       -29.3690830359  1.11E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    36 Broy./Diag. 0.50E-01    0.0     0.10324756       -29.3533002511  1.58E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    37 Broy./Diag. 0.50E-01    0.0     0.03333470       -29.3258610691  2.74E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    38 Broy./Diag. 0.50E-01    0.0     0.00564545       -29.3186496863  7.21E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    39 Broy./Diag. 0.50E-01    0.0     0.00947261       -29.3153105325  3.34E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    40 Broy./Diag. 0.50E-01    0.0     0.01110834       -29.3112228839  4.09E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    41 Broy./Diag. 0.50E-01    0.0     0.03374382       -29.2984535154  1.28E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    42 Broy./Diag. 0.50E-01    0.0     0.03797315       -29.2869181168  1.15E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    43 Broy./Diag. 0.50E-01    0.0     0.01698935       -29.2735327781  1.34E-02
+
+ *** WARNING in qs_mo_occupation.F:772 :: Fermi-Dirac smearing includes ***
+ *** the first MO                                                       ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    44 Broy./Diag. 0.50E-01    0.0     0.11556030       -29.2298130564  4.37E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    45 Broy./Diag. 0.50E-01    0.0     0.03995222       -29.1682615126  6.16E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    46 Broy./Diag. 0.50E-01    0.0     0.03288462       -29.2123354345 -4.41E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    47 Broy./Diag. 0.50E-01    0.0     0.00757804       -29.2299514708 -1.76E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    48 Broy./Diag. 0.50E-01    0.0     0.02554519       -29.2361282523 -6.18E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    49 Broy./Diag. 0.50E-01    0.0     0.00392160       -29.2472932049 -1.12E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    50 Broy./Diag. 0.50E-01    0.0     0.01020965       -29.2506747724 -3.38E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    51 Broy./Diag. 0.50E-01    0.0     0.02195079       -29.2632105025 -1.25E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    52 Broy./Diag. 0.50E-01    0.0     0.02825217       -29.2691323868 -5.92E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    53 Broy./Diag. 0.50E-01    0.0     0.05954384       -29.2937317984 -2.46E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    54 Broy./Diag. 0.50E-01    0.0     0.02638844       -29.3118919627 -1.82E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    55 Broy./Diag. 0.50E-01    0.0     0.02864994       -29.3102293754  1.66E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    56 Broy./Diag. 0.50E-01    0.0     0.03289482       -29.2993487474  1.09E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    57 Broy./Diag. 0.50E-01    0.0     0.13624977       -29.3238053030 -2.45E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    58 Broy./Diag. 0.50E-01    0.0     0.10210627       -29.3357345134 -1.19E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    59 Broy./Diag. 0.50E-01    0.0     0.03137753       -29.3220435014  1.37E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    60 Broy./Diag. 0.50E-01    0.0     0.02038286       -29.3323109939 -1.03E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    61 Broy./Diag. 0.50E-01    0.0     0.01384919       -29.3343404537 -2.03E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    62 Broy./Diag. 0.50E-01    0.0     0.01768633       -29.3281765254  6.16E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    63 Broy./Diag. 0.50E-01    0.0     0.00978972       -29.3263452240  1.83E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    64 Broy./Diag. 0.50E-01    0.0     0.02039810       -29.3246704920  1.67E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    65 Broy./Diag. 0.50E-01    0.0     0.00760798       -29.3191510246  5.52E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    66 Broy./Diag. 0.50E-01    0.0     0.00209446       -29.3180696091  1.08E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    67 Broy./Diag. 0.50E-01    0.0     0.00287220       -29.3182985173 -2.29E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    68 Broy./Diag. 0.50E-01    0.0     0.00252892       -29.3174659308  8.33E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    69 Broy./Diag. 0.50E-01    0.0     0.01808198       -29.3208046137 -3.34E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    70 Broy./Diag. 0.50E-01    0.0     0.01149138       -29.3226139089 -1.81E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    71 Broy./Diag. 0.50E-01    0.0     0.01394186       -29.3238566723 -1.24E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    72 Broy./Diag. 0.50E-01    0.0     0.00586053       -29.3257642892 -1.91E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    73 Broy./Diag. 0.50E-01    0.0     0.01990530       -29.3279160547 -2.15E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    74 Broy./Diag. 0.50E-01    0.0     0.00279437       -29.3321223304 -4.21E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    75 Broy./Diag. 0.50E-01    0.0     0.01769610       -29.3308837222  1.24E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    76 Broy./Diag. 0.50E-01    0.0     0.00525326       -29.3307847428  9.90E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    77 Broy./Diag. 0.50E-01    0.0     0.01044156       -29.3335484632 -2.76E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    78 Broy./Diag. 0.50E-01    0.0     0.00511914       -29.3343091338 -7.61E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    79 Broy./Diag. 0.50E-01    0.0     0.00801329       -29.3320283213  2.28E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    80 Broy./Diag. 0.50E-01    0.0     0.00840305       -29.3291777917  2.85E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    81 Broy./Diag. 0.50E-01    0.0     0.01403861       -29.3300648335 -8.87E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    82 Broy./Diag. 0.50E-01    0.0     0.00225995       -29.3329005530 -2.84E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    83 Broy./Diag. 0.50E-01    0.0     0.00480287       -29.3327060667  1.94E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    84 Broy./Diag. 0.50E-01    0.0     0.00307772       -29.3328912828 -1.85E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    85 Broy./Diag. 0.50E-01    0.0     0.00188384       -29.3336749124 -7.84E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    86 Broy./Diag. 0.50E-01    0.0     0.00184205       -29.3337874083 -1.12E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    87 Broy./Diag. 0.50E-01    0.0     0.00024095       -29.3337656076  2.18E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    88 Broy./Diag. 0.50E-01    0.0     0.00057789       -29.3337903989 -2.48E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    89 Broy./Diag. 0.50E-01    0.0     0.00029505       -29.3338394391 -4.90E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    90 Broy./Diag. 0.50E-01    0.0     0.00078544       -29.3338148730  2.46E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    91 Broy./Diag. 0.50E-01    0.0     0.00071408       -29.3337909539  2.39E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    92 Broy./Diag. 0.50E-01    0.0     0.00038377       -29.3337626322  2.83E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    93 Broy./Diag. 0.50E-01    0.0     0.00037591       -29.3337718587 -9.23E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    94 Broy./Diag. 0.50E-01    0.0     0.00004059       -29.3337835188 -1.17E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    95 Broy./Diag. 0.50E-01    0.0     0.00027774       -29.3338359723 -5.25E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    96 Broy./Diag. 0.50E-01    0.0     0.00073582       -29.3340066253 -1.71E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    97 Broy./Diag. 0.50E-01    0.0     0.00062151       -29.3341243845 -1.18E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    98 Broy./Diag. 0.50E-01    0.0     0.00040022       -29.3340856322  3.88E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    99 Broy./Diag. 0.50E-01    0.0     0.00027070       -29.3340809831  4.65E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   100 Broy./Diag. 0.50E-01    0.0     0.00010926       -29.3341020206 -2.10E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   101 Broy./Diag. 0.50E-01    0.0     0.00050298       -29.3341127618 -1.07E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   102 Broy./Diag. 0.50E-01    0.0     0.00055416       -29.3341232545 -1.05E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   103 Broy./Diag. 0.50E-01    0.0     0.00007695       -29.3341289233 -5.67E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   104 Broy./Diag. 0.50E-01    0.0     0.00040919       -29.3341087176  2.02E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   105 Broy./Diag. 0.50E-01    0.0     0.00018425       -29.3340395711  6.91E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   106 Broy./Diag. 0.50E-01    0.0     0.00027009       -29.3339944831  4.51E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   107 Broy./Diag. 0.50E-01    0.0     0.00051482       -29.3340118266 -1.73E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   108 Broy./Diag. 0.50E-01    0.0     0.00035653       -29.3340612670 -4.94E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   109 Broy./Diag. 0.50E-01    0.0     0.00027049       -29.3340653958 -4.13E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   110 Broy./Diag. 0.50E-01    0.0     0.00015734       -29.3340522754  1.31E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   111 Broy./Diag. 0.50E-01    0.0     0.00026954       -29.3340592267 -6.95E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   112 Broy./Diag. 0.50E-01    0.0     0.00018013       -29.3340492326  9.99E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   113 Broy./Diag. 0.50E-01    0.0     0.00027003       -29.3340423251  6.91E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   114 Broy./Diag. 0.50E-01    0.0     0.00026924       -29.3340778714 -3.55E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   115 Broy./Diag. 0.50E-01    0.0     0.00045732       -29.3340750473  2.82E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   116 Broy./Diag. 0.50E-01    0.0     0.00007914       -29.3340463228  2.87E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   117 Broy./Diag. 0.50E-01    0.0     0.00049121       -29.3340452197  1.10E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   118 Broy./Diag. 0.50E-01    0.0     0.00013095       -29.3340616613 -1.64E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   119 Broy./Diag. 0.50E-01    0.0     0.00027563       -29.3340595658  2.10E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   120 Broy./Diag. 0.50E-01    0.0     0.00023142       -29.3340600636 -4.98E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   121 Broy./Diag. 0.50E-01    0.0     0.00006577       -29.3340605956 -5.32E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   122 Broy./Diag. 0.50E-01    0.0     0.00024127       -29.3340079780  5.26E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   123 Broy./Diag. 0.50E-01    0.0     0.00027068       -29.3339677000  4.03E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   124 Broy./Diag. 0.50E-01    0.0     0.00018382       -29.3339801580 -1.25E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   125 Broy./Diag. 0.50E-01    0.0     0.00024207       -29.3339932173 -1.31E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   126 Broy./Diag. 0.50E-01    0.0     0.00014643       -29.3339803062  1.29E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   127 Broy./Diag. 0.50E-01    0.0     0.00009751       -29.3339849247 -4.62E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   128 Broy./Diag. 0.50E-01    0.0     0.00011074       -29.3340099387 -2.50E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   129 Broy./Diag. 0.50E-01    0.0     0.00027703       -29.3340338790 -2.39E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   130 Broy./Diag. 0.50E-01    0.0     0.00016541       -29.3340715030 -3.76E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   131 Broy./Diag. 0.50E-01    0.0     0.00011492       -29.3340826265 -1.11E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   132 Broy./Diag. 0.50E-01    0.0     0.00026879       -29.3340521959  3.04E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   133 Broy./Diag. 0.50E-01    0.0     0.00027120       -29.3340310044  2.12E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   134 Broy./Diag. 0.50E-01    0.0     0.00001817       -29.3340329383 -1.93E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   135 Broy./Diag. 0.50E-01    0.0     0.00027133       -29.3340327292  2.09E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   136 Broy./Diag. 0.50E-01    0.0     0.00026922       -29.3340326913  3.79E-08
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   137 Broy./Diag. 0.50E-01    0.0     0.00002483       -29.3340338993 -1.21E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   138 Broy./Diag. 0.50E-01    0.0     0.00002539       -29.3340337660  1.33E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   139 Broy./Diag. 0.50E-01    0.0     0.00026986       -29.3340293041  4.46E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   140 Broy./Diag. 0.50E-01    0.0     0.00026866       -29.3340292541  4.99E-08
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   141 Broy./Diag. 0.50E-01    0.0     0.00010075       -29.3340267508  2.50E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   142 Broy./Diag. 0.50E-01    0.0     0.00026891       -29.3340264117  3.39E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   143 Broy./Diag. 0.50E-01    0.0     0.00026918       -29.3340214603  4.95E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   144 Broy./Diag. 0.50E-01    0.0     0.00026835       -29.3340158242  5.64E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   145 Broy./Diag. 0.50E-01    0.0     0.00026878       -29.3340170504 -1.23E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   146 Broy./Diag. 0.50E-01    0.0     0.00003725       -29.3340210687 -4.02E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   147 Broy./Diag. 0.50E-01    0.0     0.00026908       -29.3340222217 -1.15E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   148 Broy./Diag. 0.50E-01    0.0     0.00005445       -29.3340168500  5.37E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   149 Broy./Diag. 0.50E-01    0.0     0.00001707       -29.3340123673  4.48E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   150 Broy./Diag. 0.50E-01    0.0     0.00001251       -29.3340136057 -1.24E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   151 Broy./Diag. 0.50E-01    0.0     0.00003428       -29.3340135920  1.37E-08
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   152 Broy./Diag. 0.50E-01    0.0     0.00004945       -29.3340142373 -6.45E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   153 Broy./Diag. 0.50E-01    0.0     0.00000309       -29.3340135564  6.81E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   154 Broy./Diag. 0.50E-01    0.0     0.00005496       -29.3340098681  3.69E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   155 Broy./Diag. 0.50E-01    0.0     0.00000766       -29.3340090625  8.06E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   156 Broy./Diag. 0.50E-01    0.0     0.00004173       -29.3340064392  2.62E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   157 Broy./Diag. 0.50E-01    0.0     0.00006885       -29.3340061589  2.80E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   158 Broy./Diag. 0.50E-01    0.0     0.00026853       -29.3340101719 -4.01E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   159 Broy./Diag. 0.50E-01    0.0     0.00026917       -29.3340127257 -2.55E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   160 Broy./Diag. 0.50E-01    0.0     0.00026836       -29.3340159771 -3.25E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   161 Broy./Diag. 0.50E-01    0.0     0.00005233       -29.3340190186 -3.04E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   162 Broy./Diag. 0.50E-01    0.0     0.00026856       -29.3340267660 -7.75E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   163 Broy./Diag. 0.50E-01    0.0     0.00000579       -29.3340282292 -1.46E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   164 Broy./Diag. 0.50E-01    0.0     0.00000237       -29.3340276397  5.89E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   165 Broy./Diag. 0.50E-01    0.0     0.00000881       -29.3340278654 -2.26E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   166 Broy./Diag. 0.50E-01    0.0     0.00000611       -29.3340283098 -4.44E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   167 Broy./Diag. 0.50E-01    0.0     0.00026921       -29.3340287222 -4.12E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   168 Broy./Diag. 0.50E-01    0.0     0.00000346       -29.3340295304 -8.08E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   169 Broy./Diag. 0.50E-01    0.0     0.00026845       -29.3340290229  5.08E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   170 Broy./Diag. 0.50E-01    0.0     0.00026866       -29.3340296369 -6.14E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   171 Broy./Diag. 0.50E-01    0.0     0.00026853       -29.3340299750 -3.38E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   172 Broy./Diag. 0.50E-01    0.0     0.00002534       -29.3340310463 -1.07E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   173 Broy./Diag. 0.50E-01    0.0     0.00026865       -29.3340319707 -9.24E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   174 Broy./Diag. 0.50E-01    0.0     0.00026839       -29.3340307369  1.23E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   175 Broy./Diag. 0.50E-01    0.0     0.00000376       -29.3340294830  1.25E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   176 Broy./Diag. 0.50E-01    0.0     0.00026843       -29.3340291131  3.70E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   177 Broy./Diag. 0.50E-01    0.0     0.00000342       -29.3340287473  3.66E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   178 Broy./Diag. 0.50E-01    0.0     0.00000197       -29.3340282295  5.18E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   179 Broy./Diag. 0.50E-01    0.0     0.00026837       -29.3340283172 -8.76E-08
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   180 Broy./Diag. 0.50E-01    0.0     0.00000205       -29.3340288633 -5.46E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   181 Broy./Diag. 0.50E-01    0.0     0.00026836       -29.3340288880 -2.47E-08
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   182 Broy./Diag. 0.50E-01    0.0     0.00000291       -29.3340291868 -2.99E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   183 Broy./Diag. 0.50E-01    0.0     0.00000174       -29.3340293308 -1.44E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   184 Broy./Diag. 0.50E-01    0.0     0.00026835       -29.3340292527  7.81E-08
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   185 Broy./Diag. 0.50E-01    0.0     0.00000418       -29.3340291036  1.49E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   186 Broy./Diag. 0.50E-01    0.0     0.00026833       -29.3340288886  2.15E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   187 Broy./Diag. 0.50E-01    0.0     0.00026834       -29.3340290106 -1.22E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   188 Broy./Diag. 0.50E-01    0.0     0.00026843       -29.3340290031  7.55E-09
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+   189 Broy./Diag. 0.50E-01    0.0     0.00000072       -29.3340288526  1.50E-07
+
+  *** SCF run converged in   189 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30890524169132
+  Repulsive potential energy:                                   0.08085450410092
+  Electronic energy:                                            0.03855759139783
+  DFTB3 3rd order energy:                                      -0.00002322804908
+  Dispersion energy:                                           -0.00428705517478
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14022542317651
+  Fermi energy:                                                -0.30691806031883
+
+  Total energy:                                               -29.33402885259295
+  Total energy (extrapolated to T->0):                        -29.26391614100470
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334028859588905
+
+ MD_VEL| Re-Initializing velocities after applying constraints
+ MD_VEL| Initial temperature [K]                                      300.000000
+ MD_VEL| COM velocity             0.0000000000     0.0000000000     0.0000000000
+ MD_VEL| COM position             9.4486306644     9.4486306644    39.2267720303
+ MD_VEL| Angular velocity        -0.0000600454    -0.0001111669     0.0000000000
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00004593       -29.3340298767 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20244959       -29.3150426857  1.90E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18492412       -29.5477519408 -2.33E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01238800       -29.3385301297  2.09E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00146075       -29.3360630133  2.47E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00594518       -29.3356792595  3.84E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00032457       -29.3347908087  8.88E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00207232       -29.3344929862  2.98E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00027547       -29.3342011552  2.92E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00094972       -29.3341405363  6.06E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00026970       -29.3340649907  7.55E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00032180       -29.3340504242  1.46E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00026827       -29.3340339190  1.65E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00026918       -29.3340341862 -2.67E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00026833       -29.3340307042  3.48E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00026839       -29.3340297401  9.64E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00026833       -29.3340296478  9.23E-08
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    18 Broy./Diag. 0.50E-01    0.0     0.00000465       -29.3340294020  2.46E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    19 Broy./Diag. 0.50E-01    0.0     0.00000010       -29.3340290730  3.29E-07
+
+  *** SCF run converged in    19 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30890525510542
+  Repulsive potential energy:                                   0.08085450410092
+  Electronic energy:                                            0.03855751860774
+  DFTB3 3rd order energy:                                      -0.00002322921611
+  Dispersion energy:                                           -0.00428705517478
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14022555618198
+  Fermi energy:                                                -0.30691789202288
+
+  Total energy:                                               -29.33402907296963
+  Total energy (extrapolated to T->0):                        -29.26391629487864
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334028977777432
+
+ MD_INI| MD initialization
+ MD_INI| Potential energy [hartree]                          -0.293340289778E+02
+ MD_INI| Kinetic energy [hartree]                             0.475022301493E-03
+ MD_INI| Temperature [K]                                              300.000000
+ MD_INI| Cell volume [bohr^3]                                 9.447668416326E+04
+ MD_INI| Cell volume [ang^3]                                  1.400000000000E+04
+ MD_INI| Cell lengths [bohr]      3.77945227E+01  3.77945227E+01  6.61404147E+01
+ MD_INI| Cell lengths [ang]       2.00000000E+01  2.00000000E+01  3.50000000E+01
+ MD_INI| Cell angles [deg]        9.00000000E+01  9.00000000E+01  9.00000000E+01
+
+ --------------------------
+ MD STEP:            1 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00338191       -29.3338490040 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20400599       -29.3148275829  1.90E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18682287       -29.5466935057 -2.32E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01273736       -29.3379550275  2.09E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00136701       -29.3353940482  2.56E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00453114       -29.3351677607  2.26E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00010156       -29.3345508498  6.17E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00153180       -29.3343293831  2.21E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00009926       -29.3340932640  2.36E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00070040       -29.3340624283  3.08E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00001683       -29.3340151267  4.73E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00021961       -29.3340076720  7.45E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000507       -29.3339980532  9.62E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00006038       -29.3340025151 -4.46E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00001091       -29.3340057392 -3.22E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00005436       -29.3340131116 -7.37E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000120       -29.3340214381 -8.33E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    18 Broy./Diag. 0.50E-01    0.0     0.00001851       -29.3340235393 -2.10E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    19 Broy./Diag. 0.50E-01    0.0     0.00000086       -29.3340256558 -2.12E-06
+
+  *** SCF run converged in    19 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30915759230274
+  Repulsive potential energy:                                   0.08113340369600
+  Electronic energy:                                            0.03850298998851
+  DFTB3 3rd order energy:                                      -0.00002311257414
+  Dispersion energy:                                           -0.00428707569476
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14019426894262
+  Fermi energy:                                                -0.30687089264496
+
+  Total energy:                                               -29.33402565582975
+  Total energy (extrapolated to T->0):                        -29.26392852135844
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334025699431621
+
+ MD| ***************************************************************************
+ MD| Step number                                                               1
+ MD| Time [fs]                                                          0.500000
+ MD| Conserved quantity [hartree]                            -0.293335526615E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.115132             0.115132
+ MD| Energy drift per atom [K]           0.510770890708E-01   0.000000000000E+00
+ MD| Potential energy [hartree]         -0.293340256994E+02  -0.293340256994E+02
+ MD| Kinetic energy [hartree]            0.473037969356E-03   0.473037969356E-03
+ MD| Temperature [K]                             298.746796           298.746796
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            2 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00278728       -29.3338165940 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20468667       -29.3147987526  1.90E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18755836       -29.5459080322 -2.31E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01275449       -29.3378257410  2.08E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00149755       -29.3352553646  2.57E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00448687       -29.3350902406  1.65E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00007910       -29.3345742914  5.16E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00140964       -29.3343753439  1.99E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00004262       -29.3341290103  2.46E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00064649       -29.3341044041  2.46E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00000845       -29.3340617461  4.27E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00018635       -29.3340540926  7.65E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000557       -29.3340447868  9.31E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00006223       -29.3340444940  2.93E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000273       -29.3340409650  3.53E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00004225       -29.3340334049  7.56E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000039       -29.3340267223  6.68E-06
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30938259056682
+  Repulsive potential energy:                                   0.08137980570303
+  Electronic energy:                                            0.03845428787441
+  DFTB3 3rd order energy:                                      -0.00002300927267
+  Dispersion energy:                                           -0.00428709946159
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14016811661722
+  Fermi energy:                                                -0.30682918136432
+
+  Total energy:                                               -29.33402672234085
+  Total energy (extrapolated to T->0):                        -29.26394266403224
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334026364007876
+
+ MD| ***************************************************************************
+ MD| Step number                                                               2
+ MD| Time [fs]                                                          1.000000
+ MD| Conserved quantity [hartree]                            -0.293335551234E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.042907             0.079019
+ MD| Energy drift per atom [K]          -0.461020638494E-01  -0.230510319247E-01
+ MD| Potential energy [hartree]         -0.293340263640E+02  -0.293340260317E+02
+ MD| Kinetic energy [hartree]            0.471240558153E-03   0.472139263754E-03
+ MD| Temperature [K]                             297.611643           298.179220
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            3 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00243665       -29.3338749070 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20470089       -29.3149185031  1.90E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18753694       -29.5453731788 -2.30E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01261690       -29.3379944437  2.07E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00142998       -29.3354751024  2.52E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00472166       -29.3352430995  2.32E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00007298       -29.3346174221  6.26E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00152781       -29.3343810099  2.36E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00008960       -29.3341268230  2.54E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00070391       -29.3340938658  3.30E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00001483       -29.3340438676  5.00E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00022851       -29.3340340719  9.80E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000804       -29.3340226810  1.14E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00005067       -29.3340236959 -1.01E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000153       -29.3340226146  1.08E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00001252       -29.3340222312  3.83E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000092       -29.3340224047 -1.73E-07
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30956577183417
+  Repulsive potential energy:                                   0.08158370781961
+  Electronic energy:                                            0.03841496387862
+  DFTB3 3rd order energy:                                      -0.00002292375024
+  Dispersion energy:                                           -0.00428712583375
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14014525494082
+  Fermi energy:                                                -0.30679510515130
+
+  Total energy:                                               -29.33402240466075
+  Total energy (extrapolated to T->0):                        -29.26394977719034
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334022485109234
+
+ MD| ***************************************************************************
+ MD| Step number                                                               3
+ MD| Time [fs]                                                          1.500000
+ MD| Conserved quantity [hartree]                            -0.293335523580E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.044669             0.067569
+ MD| Energy drift per atom [K]           0.630535457256E-01   0.565049395875E-02
+ MD| Potential energy [hartree]         -0.293340224851E+02  -0.293340248495E+02
+ MD| Kinetic energy [hartree]            0.470127064783E-03   0.471468530764E-03
+ MD| Temperature [K]                             296.908417           297.755619
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            4 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00225712       -29.3339162228 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20473147       -29.3150017271  1.89E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18751810       -29.5449679091 -2.30E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01250045       -29.3381199265  2.07E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00149031       -29.3356384912  2.48E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00516720       -29.3353657908  2.73E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00012067       -29.3346729074  6.93E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00171620       -29.3344219715  2.51E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00014171       -29.3341576341  2.64E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00080995       -29.3341160626  4.16E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00001586       -29.3340571877  5.89E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00024642       -29.3340461995  1.10E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000945       -29.3340329737  1.32E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00006172       -29.3340332048 -2.31E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000144       -29.3340306767  2.53E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00001359       -29.3340290960  1.58E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000044       -29.3340276977  1.40E-06
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30970813980571
+  Repulsive potential energy:                                   0.08173683477994
+  Electronic energy:                                            0.03838474173088
+  DFTB3 3rd order energy:                                      -0.00002285992447
+  Dispersion energy:                                           -0.00428715429175
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14013112023032
+  Fermi energy:                                                -0.30676923587807
+
+  Total energy:                                               -29.33402769774144
+  Total energy (extrapolated to T->0):                        -29.26396213762628
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334027091612143
+
+ MD| ***************************************************************************
+ MD| Step number                                                               4
+ MD| Time [fs]                                                          2.000000
+ MD| Conserved quantity [hartree]                            -0.293335568878E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.044575             0.061821
+ MD| Energy drift per atom [K]          -0.115744828289E+00  -0.246983366032E-01
+ MD| Potential energy [hartree]         -0.293340270916E+02  -0.293340254100E+02
+ MD| Kinetic energy [hartree]            0.470203796218E-03   0.471152347128E-03
+ MD| Temperature [K]                             296.956876           297.555933
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            5 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00216069       -29.3339489639 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20470621       -29.3150613609  1.89E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18747569       -29.5447216238 -2.30E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01243824       -29.3382043513  2.07E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00141326       -29.3357443679  2.46E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00514635       -29.3354377467  3.07E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00021110       -29.3346929495  7.45E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00175459       -29.3344284285  2.65E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00017827       -29.3341640215  2.64E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00080931       -29.3341185124  4.55E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00002857       -29.3340574763  6.10E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00027209       -29.3340453799  1.21E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000858       -29.3340318558  1.35E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00006900       -29.3340322090 -3.53E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000222       -29.3340295519  2.66E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00001551       -29.3340284693  1.08E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000009       -29.3340279830  4.86E-07
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30979588348393
+  Repulsive potential energy:                                   0.08183274406172
+  Electronic energy:                                            0.03836659406237
+  DFTB3 3rd order energy:                                      -0.00002282101309
+  Dispersion energy:                                           -0.00428718444380
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14012143214258
+  Fermi energy:                                                -0.30675342232619
+
+  Total energy:                                               -29.33402798295931
+  Total energy (extrapolated to T->0):                        -29.26396726688802
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334027686281036
+
+ MD| ***************************************************************************
+ MD| Step number                                                               5
+ MD| Time [fs]                                                          2.500000
+ MD| Conserved quantity [hartree]                            -0.293335557748E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.046011             0.058659
+ MD| Energy drift per atom [K]          -0.718101570738E-01  -0.341207006973E-01
+ MD| Potential energy [hartree]         -0.293340276863E+02  -0.293340258653E+02
+ MD| Kinetic energy [hartree]            0.471911529040E-03   0.471304183510E-03
+ MD| Temperature [K]                             298.035394           297.651825
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            6 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00215821       -29.3340085494 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20440346       -29.3151542263  1.89E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18708654       -29.5446917626 -2.30E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01230889       -29.3383891116  2.06E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00141406       -29.3359641535  2.42E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00561858       -29.3355911215  3.73E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00032621       -29.3347469918  8.44E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00197730       -29.3344635211  2.83E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00024970       -29.3341905775  2.73E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00090112       -29.3341355314  5.50E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00003871       -29.3340663466  6.92E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00030236       -29.3340520301  1.43E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000880       -29.3340361778  1.59E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00008388       -29.3340363576 -1.80E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000247       -29.3340329023  3.46E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00001967       -29.3340316969  1.21E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000036       -29.3340313407  3.56E-07
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30982996788379
+  Repulsive potential energy:                                   0.08186745409973
+  Electronic energy:                                            0.03836033235519
+  DFTB3 3rd order energy:                                      -0.00002280773811
+  Dispersion energy:                                           -0.00428721606457
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14011913547096
+  Fermi energy:                                                -0.30674791605933
+
+  Total energy:                                               -29.33403134070251
+  Total energy (extrapolated to T->0):                        -29.26397177296704
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334031121998315
+
+ MD| ***************************************************************************
+ MD| Step number                                                               6
+ MD| Time [fs]                                                          3.000000
+ MD| Conserved quantity [hartree]                            -0.293335555666E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.034200             0.054582
+ MD| Energy drift per atom [K]          -0.635952154038E-01  -0.390331198150E-01
+ MD| Potential energy [hartree]         -0.293340311220E+02  -0.293340267414E+02
+ MD| Kinetic energy [hartree]            0.475555367945E-03   0.472012714249E-03
+ MD| Temperature [K]                             300.336658           298.099297
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            7 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00215337       -29.3340632807 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20403088       -29.3152277341  1.88E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18663342       -29.5448405144 -2.30E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01220808       -29.3385532296  2.06E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00137938       -29.3361502527  2.40E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00594038       -29.3357212383  4.29E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00041904       -29.3347998940  9.21E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00211241       -29.3344986854  3.01E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00031954       -29.3342161351  2.83E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00096050       -29.3341510237  6.51E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00005267       -29.3340741239  7.69E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00033784       -29.3340583161  1.58E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000758       -29.3340413307  1.70E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00009687       -29.3340414804 -1.50E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000301       -29.3340375752  3.91E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00002632       -29.3340364050  1.17E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000047       -29.3340364599 -5.49E-08
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30980827009889
+  Repulsive potential energy:                                   0.08183948978572
+  Electronic energy:                                            0.03836636418681
+  DFTB3 3rd order energy:                                      -0.00002282103105
+  Dispersion energy:                                           -0.00428724909641
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14012397365282
+  Fermi energy:                                                -0.30675294348913
+
+  Total energy:                                               -29.33403645990665
+  Total energy (extrapolated to T->0):                        -29.26397447308023
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334036310243832
+
+ MD| ***************************************************************************
+ MD| Step number                                                               7
+ MD| Time [fs]                                                          3.500000
+ MD| Conserved quantity [hartree]                            -0.293335550599E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.045346             0.053263
+ MD| Energy drift per atom [K]          -0.435934315110E-01  -0.396845929145E-01
+ MD| Potential energy [hartree]         -0.293340363102E+02  -0.293340281084E+02
+ MD| Kinetic energy [hartree]            0.481250349111E-03   0.473332376372E-03
+ MD| Temperature [K]                             303.933319           298.932729
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            8 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00214622       -29.3341221692 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20351612       -29.3152990794  1.88E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18602281       -29.5451774153 -2.30E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01210871       -29.3387339830  2.06E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00135565       -29.3363482082  2.39E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00627804       -29.3358560588  4.92E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00053253       -29.3348496771  1.01E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00227019       -29.3345325576  3.17E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00039349       -29.3342418419  2.91E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00102328       -29.3341680190  7.38E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00006874       -29.3340846986  8.33E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00036700       -29.3340670736  1.76E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000626       -29.3340485753  1.85E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00011026       -29.3340487045 -1.29E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000334       -29.3340443295  4.38E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00003232       -29.3340431813  1.15E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000058       -29.3340435852 -4.04E-07
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30973197329554
+  Repulsive potential energy:                                   0.08174998451802
+  Electronic energy:                                            0.03838444432805
+  DFTB3 3rd order energy:                                      -0.00002285980153
+  Dispersion energy:                                           -0.00428728365416
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14013589729858
+  Fermi energy:                                                -0.30676837706607
+
+  Total energy:                                               -29.33404358520374
+  Total energy (extrapolated to T->0):                        -29.26397563655445
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334043490766881
+
+ MD| ***************************************************************************
+ MD| Step number                                                               8
+ MD| Time [fs]                                                          4.000000
+ MD| Conserved quantity [hartree]                            -0.293335545842E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.037032             0.051234
+ MD| Energy drift per atom [K]          -0.248154069995E-01  -0.378259446751E-01
+ MD| Potential energy [hartree]         -0.293340434908E+02  -0.293340300312E+02
+ MD| Kinetic energy [hartree]            0.488906604450E-03   0.475279154882E-03
+ MD| Temperature [K]                             308.768622           300.162216
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:            9 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00213740       -29.3341799193 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20290707       -29.3153593098  1.88E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18531126       -29.5456841407 -2.30E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01202124       -29.3389121858  2.07E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00133685       -29.3365351364  2.38E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00658947       -29.3359822467  5.53E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00063534       -29.3348999328  1.08E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00240577       -29.3345686934  3.31E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00047087       -29.3342696328  2.99E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00107945       -29.3341860652  8.36E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00008527       -29.3340959376  9.01E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00039566       -29.3340768286  1.91E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000439       -29.3340571625  1.97E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00012247       -29.3340573123 -1.50E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000374       -29.3340525863  4.73E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00003813       -29.3340515249  1.06E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000064       -29.3340523415 -8.17E-07
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30960411671344
+  Repulsive potential energy:                                   0.08160261776182
+  Electronic energy:                                            0.03841391422036
+  DFTB3 3rd order energy:                                      -0.00002292294014
+  Dispersion energy:                                           -0.00428732001961
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14015451385519
+  Fermi energy:                                                -0.30679359627255
+
+  Total energy:                                               -29.33405234154620
+  Total energy (extrapolated to T->0):                        -29.26397508461860
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334052310017405
+
+ MD| ***************************************************************************
+ MD| Step number                                                               9
+ MD| Time [fs]                                                          4.500000
+ MD| Conserved quantity [hartree]                            -0.293335540668E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.033083             0.049217
+ MD| Energy drift per atom [K]          -0.439248601557E-02  -0.341111159352E-01
+ MD| Potential energy [hartree]         -0.293340523100E+02  -0.293340325066E+02
+ MD| Kinetic energy [hartree]            0.498243259928E-03   0.477830722109E-03
+ MD| Temperature [K]                             314.665180           301.773656
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ --------------------------
+ MD STEP:           10 / 10
+ --------------------------
+
+ Extrapolation method: ASPC
+
+ Number of electrons:                                                         76
+ Number of occupied orbitals:                                                 48
+ Number of molecular orbitals:                                                48
+
+ Number of orbital functions:                                                 62
+ Number of independent orbital functions:                                     62
+
+
+ SCF WAVEFUNCTION OPTIMIZATION
+
+  Step     Update method      Time    Convergence         Total energy    Change
+  ------------------------------------------------------------------------------
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     1 NoMix/Diag. 0.50E-01    0.0     0.00212717       -29.3342349273 -2.93E+01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     2 Mixing/Diag.0.50E-01    0.0     1.20221528       -29.3154083005  1.88E-02
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     3 Broy./Diag. 0.50E-01    0.0     1.18451436       -29.5463419808 -2.31E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     4 Broy./Diag. 0.50E-01    0.0     0.01194858       -29.3390845247  2.07E-01
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     5 Broy./Diag. 0.50E-01    0.0     0.00130204       -29.3367093366  2.38E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     6 Broy./Diag. 0.50E-01    0.0     0.00686165       -29.3360995225  6.10E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     7 Broy./Diag. 0.50E-01    0.0     0.00073539       -29.3349473335  1.15E-03
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     8 Broy./Diag. 0.50E-01    0.0     0.00252764       -29.3346032391  3.44E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+     9 Broy./Diag. 0.50E-01    0.0     0.00054316       -29.3342959916  3.07E-04
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    10 Broy./Diag. 0.50E-01    0.0     0.00112908       -29.3342040323  9.20E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    11 Broy./Diag. 0.50E-01    0.0     0.00010210       -29.3341081770  9.59E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    12 Broy./Diag. 0.50E-01    0.0     0.00041959       -29.3340876958  2.05E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    13 Broy./Diag. 0.50E-01    0.0     0.00000240       -29.3340669489  2.07E-05
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    14 Broy./Diag. 0.50E-01    0.0     0.00013331       -29.3340671445 -1.96E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    15 Broy./Diag. 0.50E-01    0.0     0.00000404       -29.3340621360  5.01E-06
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    16 Broy./Diag. 0.50E-01    0.0     0.00004334       -29.3340611665  9.69E-07
+
+ *** WARNING in qs_mo_occupation.F:784 :: Fermi-Dirac smearing includes ***
+ *** the last MO => Add more MOs for proper smearing.                   ***
+
+    17 Broy./Diag. 0.50E-01    0.0     0.00000069       -29.3340623633 -1.20E-06
+
+  *** SCF run converged in    17 steps ***
+
+
+  Core Hamiltonian energy:                                    -29.30942990353727
+  Repulsive potential energy:                                   0.08140342827725
+  Electronic energy:                                            0.03845366657775
+  DFTB3 3rd order energy:                                      -0.00002300804929
+  Dispersion energy:                                           -0.00428735862818
+  Correction for halogen bonding:                               0.00000000000000
+  Electronic entropic energy:                                  -0.14017918796192
+  Fermi energy:                                                -0.30682764016174
+
+  Total energy:                                               -29.33406236332166
+  Total energy (extrapolated to T->0):                        -29.26397276934070
+
+ ENERGY| Total FORCE_EVAL ( QS ) energy [hartree]            -29.334062398794298
+
+ MD| ***************************************************************************
+ MD| Step number                                                              10
+ MD| Time [fs]                                                          5.000000
+ MD| Conserved quantity [hartree]                            -0.293335535655E+02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.032582             0.047554
+ MD| Energy drift per atom [K]           0.153922196868E-01  -0.291607823730E-01
+ MD| Potential energy [hartree]         -0.293340623988E+02  -0.293340354958E+02
+ MD| Kinetic energy [hartree]            0.508833272899E-03   0.480930977188E-03
+ MD| Temperature [K]                             321.353295           303.731620
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     617
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ COUNTER                                    TOTAL       BLAS       SMM       ACC
+ flops     4 x    16 x     4                92160       0.0%    100.0%      0.0%     
+ flops     4 x    32 x     4               184320       0.0%    100.0%      0.0%     
+ flops     4 x    16 x     9               311040       0.0%    100.0%      0.0%     
+ flops     9 x    16 x     4               311040       0.0%    100.0%      0.0%     
+ flops     4 x     4 x    16               619008       0.0%    100.0%      0.0%     
+ flops     4 x    32 x     9               622080       0.0%    100.0%      0.0%     
+ flops     9 x    32 x     4               622080       0.0%    100.0%      0.0%     
+ flops     4 x     4 x    32              1238016       0.0%    100.0%      0.0%     
+ flops     4 x     9 x    16              1392768       0.0%    100.0%      0.0%     
+ flops     9 x     4 x    16              1392768       0.0%    100.0%      0.0%     
+ flops     4 x     9 x    32              2785536       0.0%    100.0%      0.0%     
+ flops     9 x     4 x    32              2785536       0.0%    100.0%      0.0%     
+ flops     9 x    16 x     9              3965760       0.0%    100.0%      0.0%     
+ flops     9 x    32 x     9              7931520       0.0%    100.0%      0.0%     
+ flops     9 x     9 x    16             20891520       0.0%    100.0%      0.0%     
+ flops     9 x     9 x    32             41783040       0.0%    100.0%      0.0%     
+ flops inhomo. stacks                           0       0.0%      0.0%      0.0%
+ flops total                        86.928192E+06       0.0%    100.0%      0.0%
+ flops max/rank                     43.929120E+06       0.0%    100.0%      0.0%
+ matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
+ matmuls total                              27874       0.0%    100.0%      0.0%
+ number of processed stacks                  7888       0.0%    100.0%      0.0%
+ average stack size                                     0.0       3.5       0.0
+ marketing flops                   165.322752E+06
+ -------------------------------------------------------------------------------
+ # multiplications                            448
+ max memory usage/rank               1.424749E+09
+ # max total images/rank                        2
+ # max 3D layers                                1
+ # MPI messages exchanged                     896
+ MPI messages size (bytes):
+  total size                        10.665984E+06
+  min size                           7.936000E+03
+  max size                          15.872000E+03
+  average size                      11.904000E+03
+ MPI breakdown and total messages size (bytes):
+             size <=      128                   0                        0
+       128 < size <=     8192                 403                  3198208
+      8192 < size <=    32768                 493                  7467776
+     32768 < size <=   131072                   0                        0
+    131072 < size <=  4194304                   0                        0
+   4194304 < size <= 16777216                   0                        0
+  16777216 < size                               0                        0
+ -------------------------------------------------------------------------------
+
+ *** WARNING in dbcsr_mm.F:301 :: Using a non-square number of MPI ranks ***
+ *** might lead to poor performance. Used ranks: 2 Suggested: 1 4        ***
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                      DBCSR MESSAGE PASSING PERFORMANCE                      -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast               17                     12.
+ MP_Allreduce         2201                      8.
+ MP_Alltoall          7168                   4802.
+ MP_ISend             3584                   2525.
+ MP_IRecv             3584                   2076.
+ -------------------------------------------------------------------------------
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                             FFT TIMING REPORT                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE                          CALLS           SELF TIME          TOTAL TIME
+                                          AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
+ -------------------------------------------------------------------------------
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                          OFFLOAD MEMPOOL STATISTICS                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ Memory consumption                Number of allocations  Used [MiB]  Size [MiB]
+ Host                                                  1           0           0
+ -------------------------------------------------------------------------------
+
+ MEMORY| Estimated peak process memory [MiB]                                 617
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Group                3
+ MP_Bcast              417                  25183.
+ MP_Allreduce        12613                     52.
+ MP_Sync               392
+ MP_Alltoall           440                  24462.
+ MP_SendRecv            96                    134.
+ -------------------------------------------------------------------------------
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2026.2 (Development Version), the CP2K developers group (2026).
+ CP2K is freely available from https://www.cp2k.org/ .
+ 
+ M. Iannuzzi, J. Wilhelm, F. Stein, A. Bussy, H. Elgabarty, D. Golze, A. Hehn, 
+ M. Graml, S. Marek, B. Sertcan Gökmen, C. Schran, H. Forbert, R. Z. 
+ Khaliullin, A. Kozhevnikov, M. Taillefumier, R. Meli, V. V. Rybkin, M. Brehm, 
+ R. Schade, O. Schütt, J. V. Pototschnig, H. Mirhosseini, A. Knüpfer, D. Marx, 
+ M. Krack, J. Hutter, T. D. Kühne.
+ J. Phys. Chem. B 130, 1237-1310 (2026).
+ The CP2K Program Package Made Simple.
+ https://doi.org/10.1021/acs.jpcb.5c05851
+
+ L. Wittmann, I. Gordiy, M. Friede, B. Helmich-Paris, S. Grimme, A. Hansen, M. 
+ Bursch.
+ Phys. Chem. Chem. Phys. 26, 21379-21394 (2024).
+ Extension of the D3 and D4 London dispersion corrections to the full actinides 
+ series.
+ https://doi.org/10.1039/d4cp01514b
+
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ P. Pracht, E. Caldeweyher, S. Ehlert, S. Grimme.
+ ChemRxiv, (2019).
+ A Robust Non-Self-Consistent Tight-Binding Quantum Chemistry Method for large 
+ Molecules.
+ https://doi.org/10.26434/chemrxiv.8326202.v1
+
+ S. Grimme, C. Bannwarth, P. Shushkov.
+ J. Chem. Theory Comput. 13, 1989 (2017).
+ A Robust and Accurate Tight-Binding Quantum Chemical Method for Structures, 
+ Vibrational Frequencies, and Noncovalent Interactions of Large Molecular 
+ Systems Parametrized for All spd-Block Elements (Z = 1-86).
+ https://doi.org/10.1021/acs.jctc.7b00118
+
+ L. Goerigk, A. Hansen, C. Bauer, S. Ehrlich, A. Najibi, S. Grimme.
+ Phys. Chem. Chem. Phys. 19, 32184-32215 (2017).
+ A look at the density functional theory zoo with the advanced GMTKN55 database 
+ for general main group thermochemistry, kinetics and noncovalent interactions.
+ https://doi.org/10.1039/C7CP04913G
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ S. Grimme, S. Ehrlich, L. Goerigk.
+ J. Comput. Chem. 32, 1456 (2011).
+ Effect of the damping function in dispersion corrected density functional 
+ theory.
+ https://doi.org/10.1002/jcc.21759
+
+ S. Grimme, J. Antony, S. Ehrlich, H. Krieg.
+ J. Chem. Phys. 132, 154104 (2010).
+ A consistent and accurate ab initio parametrization of density functional 
+ dispersion correction (DFT-D) for the 94 elements H-Pu.
+ https://doi.org/10.1063/1.3382344
+
+ T. D. Kühne, M. Krack, F. R. Mohamed, M. Parrinello.
+ Phys. Rev. Lett. 98, 066401 (2007).
+ Efficient and accurate Car-Parrinello-like approach to Born-Oppenheimer 
+ molecular dynamics.
+ https://doi.org/10.1103/PhysRevLett.98.066401
+
+ J. Kolafa.
+ J. Comput. Chem. 25, 335-342 (2004).
+ Time-reversible always stable predictor-corrector method for molecular dynamics 
+ of polarizable molecules.
+ https://doi.org/10.1002/jcc.10385
+
+ N. D. Mermin.
+ Phys. Rev. 137, A1441-A1443 (1965).
+ Thermal Properties of the Inhomogeneous Electron Gas.
+ https://doi.org/10.1103/PhysRev.137.A1441
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.003    0.003    0.838    0.838
+ qs_mol_dyn_low                       1  2.0    0.002    0.002    0.765    0.765
+ qs_forces                           12  3.9    0.000    0.000    0.746    0.746
+ qs_energies                         12  4.9    0.000    0.000    0.733    0.733
+ scf_env_do_scf                      12  5.9    0.000    0.000    0.629    0.629
+ scf_env_do_scf_inner_loop          380  7.0    0.006    0.009    0.628    0.628
+ qs_scf_new_mos                     380  8.0    0.003    0.003    0.567    0.570
+ velocity_verlet                     10  3.0    0.001    0.001    0.402    0.409
+ eigensolver                        380  8.9    0.007    0.007    0.301    0.301
+ setup_velocities                     1  3.0    0.000    0.000    0.286    0.286
+ cp_dbcsr_plus_fm_fm_t              403  9.9    0.002    0.002    0.280    0.284
+ calculate_dm_sparse                391  8.9    0.001    0.001    0.260    0.265
+ dbcsr_multiply_generic             448 10.9    0.008    0.008    0.254    0.256
+ cp_fm_syevd                        391 10.0    0.001    0.001    0.240    0.241
+ cp_fm_syevd_base                   391 11.0    0.236    0.236    0.236    0.236
+ multiply_cannon                    448 11.9    0.013    0.013    0.129    0.132
+ mp_waitall_1                     12544 15.4    0.109    0.112    0.109    0.112
+ multiply_cannon_loop               448 12.9    0.002    0.002    0.106    0.108
+ make_m2s                           896 11.9    0.004    0.004    0.095    0.095
+ multiply_cannon_metrocomm1         896 13.9    0.001    0.001    0.077    0.086
+ init_scf_run                        12  5.9    0.000    0.000    0.073    0.074
+ make_images                        896 12.9    0.007    0.007    0.072    0.072
+ scf_env_initial_rho_setup           12  6.9    0.000    0.000    0.069    0.070
+ wfi_extrapolate                     12  7.9    0.000    0.000    0.069    0.069
+ qs_init_subsys                       1  2.0    0.001    0.001    0.069    0.069
+ qs_dispersion_pairpot_init           1  3.0    0.026    0.051    0.053    0.053
+ mp_bcast_dv_src                      1  4.0    0.026    0.051    0.026    0.051
+ copy_fm_to_dbcsr                   851 10.9    0.001    0.001    0.048    0.050
+ cp_fm_cholesky_restore            1140  9.9    0.040    0.048    0.040    0.048
+ make_images_data                   896 13.9    0.004    0.004    0.048    0.048
+ hybrid_alltoall_any                896 14.9    0.003    0.003    0.041    0.041
+ qs_ks_update_qs_env                380  8.0    0.001    0.001    0.040    0.041
+ dbcsr_complete_redistribute        896 11.8    0.014    0.015    0.039    0.041
+ cp_fm_uplo_to_full                 391 10.0    0.026    0.036    0.026    0.036
+ rebuild_ks_matrix                  392  8.9    0.000    0.000    0.035    0.035
+ build_gfn1_xtb_ks_matrix           392  9.9    0.003    0.003    0.034    0.034
+ cp_dbcsr_sm_fm_multiply             45  9.5    0.000    0.000    0.033    0.033
+ multiply_cannon_metrocomm2         448 13.9    0.001    0.001    0.022    0.029
+ mp_isend_dv                        896 15.4    0.028    0.029    0.028    0.029
+ cp_dbcsr_sm_fm_multiply_core        45 10.5    0.000    0.000    0.026    0.026
+ reorthogonalize_vectors             11  8.9    0.000    0.000    0.024    0.024
+ make_basis_lowdin                   11  9.9    0.000    0.000    0.024    0.024
+ compute_matrix_w                    12  5.9    0.000    0.000    0.021    0.021
+ calculate_w_matrix_1                12  6.9    0.000    0.000    0.021    0.021
+ set_mo_occupation_1                392  9.9    0.019    0.021    0.019    0.021
+ set_mo_occupation_2                380  8.9    0.000    0.000    0.018    0.021
+ charge_mixing                      392 10.9    0.004    0.004    0.017    0.017
+ mp_sum_dm                         1725  9.6    0.010    0.017    0.010    0.017
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 406
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 18:15:30.128
+ ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+ **    ****   ******    PROGRAM RAN BY                                  user
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3848814
+  **** **  *******  **  PROGRAM STOPPED IN /scratch/...

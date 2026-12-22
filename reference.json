@@ -1,0 +1,1610 @@
+{
+ "Ag14_periodic_NONE_fixed_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 36,
+  "variation": [
+   0.536,
+   0.493,
+   0.254,
+   5.76e-07,
+   5.42e-07,
+   2.99e-07
+  ],
+  "displacement": [
+   16.1,
+   16.0,
+   9.36
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_2_atoms": {
+  "conserved": 1,
+  "degrees_of_freedom": 35,
+  "variation": [
+   2.36,
+   1.51,
+   0.837,
+   0.38,
+   0.327,
+   3.43e-07
+  ],
+  "displacement": [
+   9.46
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_3_atoms_on_a_line": {
+  "conserved": 1,
+  "degrees_of_freedom": 32,
+  "variation": [
+   1.42,
+   1.09,
+   0.624,
+   0.418,
+   0.335,
+   4.1e-07
+  ],
+  "displacement": [
+   11.4
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_3_atoms_not_on_a_line": {
+  "conserved": 0,
+  "degrees_of_freedom": 33,
+  "variation": [
+   1.37,
+   1.11,
+   0.686,
+   0.36,
+   0.295,
+   0.276
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_fixed_10_atoms": {
+  "conserved": 0,
+  "degrees_of_freedom": 12,
+  "variation": [
+   1.75,
+   1.18,
+   0.664,
+   0.266,
+   0.123,
+   0.0272
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_fixed_13_atoms_one_free": {
+  "conserved": 0,
+  "degrees_of_freedom": 3,
+  "variation": [
+   2.23,
+   0.981,
+   0.25,
+   0.0158,
+   0.00228,
+   0.00149
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_fixed_X_of_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 38,
+  "variation": [
+   0.748,
+   0.0821,
+   0.0662,
+   6.34e-07,
+   4.36e-07,
+   2.2e-07
+  ],
+  "displacement": [
+   8.61,
+   3.79,
+   1.86
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_Y_of_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 38,
+  "variation": [
+   0.58,
+   0.1,
+   0.0183,
+   5.52e-07,
+   4.58e-07,
+   2.24e-07
+  ],
+  "displacement": [
+   6.85,
+   3.87,
+   2.33
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_Z_of_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 38,
+  "variation": [
+   0.668,
+   0.146,
+   0.0824,
+   5.6e-07,
+   4.6e-07,
+   2.54e-07
+  ],
+  "displacement": [
+   5.87,
+   4.01,
+   2.53
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_XY_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 38,
+  "variation": [
+   0.92,
+   0.29,
+   0.0592,
+   0.036,
+   4.54e-07,
+   4.17e-07
+  ],
+  "displacement": [
+   7.07,
+   4.38
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_XZ_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 38,
+  "variation": [
+   1.02,
+   0.434,
+   0.0724,
+   0.0165,
+   4.73e-07,
+   4.41e-07
+  ],
+  "displacement": [
+   6.5,
+   4.4
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_YZ_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 38,
+  "variation": [
+   0.612,
+   0.44,
+   0.0725,
+   0.042,
+   4.79e-07,
+   4.24e-07
+  ],
+  "displacement": [
+   9.48,
+   4.01
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_Z_of_bottom_layer": {
+  "conserved": 3,
+  "degrees_of_freedom": 34,
+  "variation": [
+   1.09,
+   0.678,
+   0.359,
+   6.98e-07,
+   5.01e-07,
+   2.81e-07
+  ],
+  "displacement": [
+   6.64,
+   4.03,
+   2.63
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_XY_of_bottom_layer": {
+  "conserved": 1,
+  "degrees_of_freedom": 31,
+  "variation": [
+   1.24,
+   0.541,
+   0.391,
+   0.342,
+   0.117,
+   5.99e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_XY_of_2_atoms_same_x_and_y": {
+  "conserved": 2,
+  "degrees_of_freedom": 36,
+  "variation": [
+   1.45,
+   1.31,
+   0.281,
+   0.23,
+   4.48e-07,
+   4.02e-07
+  ],
+  "displacement": [
+   6.3,
+   4.03
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_XY_of_2_atoms_different_y": {
+  "conserved": 1,
+  "degrees_of_freedom": 37,
+  "variation": [
+   1.14,
+   0.96,
+   0.662,
+   0.412,
+   0.0827,
+   4.33e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_X_of_1_atom_Y_of_another": {
+  "conserved": 1,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.3,
+   0.609,
+   0.167,
+   0.0431,
+   0.0167,
+   4.5e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_1_atom_and_Z_of_another": {
+  "conserved": 1,
+  "degrees_of_freedom": 37,
+  "variation": [
+   1.13,
+   1.01,
+   0.525,
+   0.261,
+   0.0751,
+   4.91e-07
+  ],
+  "displacement": [
+   14.0
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_1_atom_and_XY_of_another_same_x_and_y": {
+  "conserved": 1,
+  "degrees_of_freedom": 36,
+  "variation": [
+   1.96,
+   0.802,
+   0.672,
+   0.397,
+   0.242,
+   3.89e-07
+  ],
+  "displacement": [
+   12.0
+  ]
+ },
+ "Ag14_periodic_NONE_fixed_Z_of_all_atoms": {
+  "conserved": 3,
+  "degrees_of_freedom": 25,
+  "variation": [
+   0.584,
+   0.489,
+   9.62e-07,
+   7.15e-07,
+   3.67e-07,
+   8.16e-18
+  ],
+  "displacement": [
+   6.16,
+   4.2,
+   2.56,
+   7.87e-17
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_1_atom": {
+  "conserved": 0,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.36,
+   0.948,
+   0.904,
+   0.659,
+   0.522,
+   0.453
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_2_atoms": {
+  "conserved": 0,
+  "degrees_of_freedom": 36,
+  "variation": [
+   1.76,
+   1.28,
+   0.865,
+   0.68,
+   0.395,
+   0.298
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_3_atoms_on_a_line": {
+  "conserved": 0,
+  "degrees_of_freedom": 33,
+  "variation": [
+   1.59,
+   1.4,
+   0.564,
+   0.509,
+   0.389,
+   0.302
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_3_atoms_not_on_a_line": {
+  "conserved": 0,
+  "degrees_of_freedom": 33,
+  "variation": [
+   1.53,
+   0.869,
+   0.832,
+   0.603,
+   0.445,
+   0.327
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_10_atoms": {
+  "conserved": 0,
+  "degrees_of_freedom": 12,
+  "variation": [
+   1.46,
+   1.08,
+   0.71,
+   0.405,
+   0.228,
+   0.069
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_13_atoms_one_free": {
+  "conserved": 0,
+  "degrees_of_freedom": 3,
+  "variation": [
+   2.12,
+   1.2,
+   0.245,
+   0.0229,
+   0.00327,
+   0.00148
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_X_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 39,
+  "variation": [
+   0.875,
+   0.64,
+   0.371,
+   0.355,
+   3.02e-07,
+   2.91e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_Y_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.03,
+   0.627,
+   0.493,
+   0.358,
+   3.21e-07,
+   2.98e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_Z_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 39,
+  "variation": [
+   0.992,
+   0.662,
+   0.588,
+   0.518,
+   3.05e-07,
+   2.92e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_XY_of_1_atom": {
+  "conserved": 1,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.22,
+   0.867,
+   0.649,
+   0.435,
+   0.343,
+   3e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_XZ_of_1_atom": {
+  "conserved": 1,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.75,
+   1.01,
+   0.73,
+   0.557,
+   0.513,
+   2.88e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_YZ_of_1_atom": {
+  "conserved": 1,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.46,
+   0.87,
+   0.653,
+   0.48,
+   0.384,
+   3e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_Z_of_bottom_layer": {
+  "conserved": 2,
+  "degrees_of_freedom": 35,
+  "variation": [
+   1.35,
+   0.712,
+   0.604,
+   0.43,
+   3.2e-07,
+   2.9e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_XY_of_bottom_layer": {
+  "conserved": 1,
+  "degrees_of_freedom": 31,
+  "variation": [
+   1.8,
+   1.15,
+   0.561,
+   0.423,
+   0.254,
+   3.67e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_XY_of_2_atoms_same_x_and_y": {
+  "conserved": 1,
+  "degrees_of_freedom": 37,
+  "variation": [
+   1.73,
+   1.54,
+   0.717,
+   0.542,
+   0.417,
+   3.09e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_XY_of_2_atoms_different_y": {
+  "conserved": 1,
+  "degrees_of_freedom": 37,
+  "variation": [
+   1.7,
+   1.06,
+   0.611,
+   0.514,
+   0.332,
+   3.87e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_X_of_1_atom_Y_of_another": {
+  "conserved": 1,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.3,
+   0.742,
+   0.54,
+   0.412,
+   0.287,
+   2.85e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XYZ_fixed_1_atom_and_Z_of_another": {
+  "conserved": 0,
+  "degrees_of_freedom": 38,
+  "variation": [
+   1.75,
+   1.02,
+   0.806,
+   0.555,
+   0.328,
+   0.241
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_1_atom_and_XY_of_another_same_x_and_y": {
+  "conserved": 0,
+  "degrees_of_freedom": 37,
+  "variation": [
+   1.36,
+   0.879,
+   0.607,
+   0.569,
+   0.509,
+   0.314
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XYZ_fixed_Z_of_all_atoms": {
+  "conserved": 2,
+  "degrees_of_freedom": 26,
+  "variation": [
+   0.676,
+   0.363,
+   0.249,
+   6.96e-07,
+   6.23e-07,
+   5.63e-18
+  ],
+  "displacement": [
+   3.74,
+   3.74,
+   2.65e-16
+  ]
+ },
+ "Ag14_periodic_Z_fixed_1_atom": {
+  "conserved": 1,
+  "degrees_of_freedom": 38,
+  "variation": [
+   1.05,
+   0.793,
+   0.723,
+   0.536,
+   0.377,
+   3.04e-07
+  ],
+  "displacement": [
+   11.1
+  ]
+ },
+ "Ag14_periodic_Z_fixed_2_atoms": {
+  "conserved": 0,
+  "degrees_of_freedom": 36,
+  "variation": [
+   2.11,
+   1.14,
+   0.943,
+   0.577,
+   0.451,
+   0.238
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_Z_fixed_10_atoms": {
+  "conserved": 0,
+  "degrees_of_freedom": 12,
+  "variation": [
+   1.76,
+   1.18,
+   0.665,
+   0.276,
+   0.131,
+   0.0281
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_Z_fixed_X_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.04,
+   0.663,
+   0.49,
+   0.0631,
+   3.61e-07,
+   3.43e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_Z_fixed_Z_of_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 38,
+  "variation": [
+   1.13,
+   0.681,
+   0.559,
+   4.31e-07,
+   3.16e-07,
+   1.68e-07
+  ],
+  "displacement": [
+   6.05,
+   3.94,
+   2.55
+  ]
+ },
+ "Ag14_periodic_Z_fixed_XY_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 38,
+  "variation": [
+   1.44,
+   0.917,
+   0.433,
+   0.406,
+   3.52e-07,
+   2.75e-07
+  ],
+  "displacement": [
+   10.7,
+   3.74
+  ]
+ },
+ "Ag14_periodic_Z_fixed_Z_of_bottom_layer": {
+  "conserved": 3,
+  "degrees_of_freedom": 34,
+  "variation": [
+   1.2,
+   0.509,
+   0.383,
+   4.35e-07,
+   3.52e-07,
+   1.76e-07
+  ],
+  "displacement": [
+   5.62,
+   3.83,
+   2.63
+  ]
+ },
+ "Ag14_periodic_Z_fixed_XY_of_2_atoms_same_x_and_y": {
+  "conserved": 2,
+  "degrees_of_freedom": 36,
+  "variation": [
+   1.04,
+   0.924,
+   0.549,
+   0.422,
+   3.21e-07,
+   2.92e-07
+  ],
+  "displacement": [
+   7.15,
+   3.77
+  ]
+ },
+ "Ag14_periodic_XY_fixed_1_atom": {
+  "conserved": 0,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.85,
+   0.864,
+   0.833,
+   0.652,
+   0.457,
+   0.369
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XY_fixed_2_atoms": {
+  "conserved": 0,
+  "degrees_of_freedom": 36,
+  "variation": [
+   1.58,
+   1.1,
+   0.805,
+   0.614,
+   0.378,
+   0.248
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XY_fixed_10_atoms": {
+  "conserved": 0,
+  "degrees_of_freedom": 12,
+  "variation": [
+   1.46,
+   1.07,
+   0.716,
+   0.405,
+   0.227,
+   0.0634
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_XY_fixed_X_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 39,
+  "variation": [
+   0.805,
+   0.612,
+   0.501,
+   0.447,
+   2.9e-07,
+   2.53e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_XY_fixed_Z_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 39,
+  "variation": [
+   0.958,
+   0.806,
+   0.654,
+   0.357,
+   2.79e-07,
+   2.42e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_XY_fixed_XY_of_1_atom": {
+  "conserved": 1,
+  "degrees_of_freedom": 39,
+  "variation": [
+   1.5,
+   1.16,
+   0.66,
+   0.461,
+   0.381,
+   2.46e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag14_periodic_XY_fixed_Z_of_bottom_layer": {
+  "conserved": 2,
+  "degrees_of_freedom": 35,
+  "variation": [
+   1.77,
+   1.08,
+   0.767,
+   0.355,
+   2.59e-07,
+   2.37e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_XY_fixed_XY_of_2_atoms_same_x_and_y": {
+  "conserved": 1,
+  "degrees_of_freedom": 37,
+  "variation": [
+   1.19,
+   0.811,
+   0.425,
+   0.368,
+   0.3,
+   2.63e-07
+  ],
+  "displacement": [
+   3.74
+  ]
+ },
+ "Ag2_periodic_NONE_fixed_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 1,
+  "variation": [
+   1.19,
+   0.568,
+   6.05e-07,
+   4.97e-07,
+   3.36e-07,
+   1.1e-07
+  ],
+  "displacement": [
+   3.36,
+   2.58,
+   7.51e-08
+  ]
+ },
+ "Ag2_periodic_NONE_fixed_Z_of_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 2,
+  "variation": [
+   1.49,
+   0.183,
+   0.131,
+   4.58e-07,
+   2.83e-07,
+   2.24e-07
+  ],
+  "displacement": [
+   2.75,
+   1.53,
+   0.8
+  ]
+ },
+ "Ag2_periodic_NONE_fixed_Z_of_2_atoms": {
+  "conserved": 3,
+  "degrees_of_freedom": 1,
+  "variation": [
+   6.2e-07,
+   2.99e-07,
+   2.3e-07,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "displacement": [
+   4.15,
+   1.45,
+   0.576,
+   0.0
+  ]
+ },
+ "Ag2_periodic_XYZ_fixed_1_atom": {
+  "conserved": 0,
+  "degrees_of_freedom": 3,
+  "variation": [
+   1.15,
+   0.57,
+   0.0837,
+   0.0217,
+   0.00411,
+   0.00312
+  ],
+  "displacement": []
+ },
+ "Ag2_periodic_XYZ_fixed_Z_of_1_atom": {
+  "conserved": 2,
+  "degrees_of_freedom": 3,
+  "variation": [
+   1.42,
+   0.189,
+   0.115,
+   0.0424,
+   4.06e-07,
+   2.84e-07
+  ],
+  "displacement": [
+   1.41,
+   1.41
+  ]
+ },
+ "Ag2_periodic_XYZ_fixed_Z_of_2_atoms": {
+  "conserved": 2,
+  "degrees_of_freedom": 2,
+  "variation": [
+   0.0337,
+   3.74e-07,
+   2.87e-07,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "displacement": [
+   1.41,
+   1.41,
+   0.0,
+   0.0
+  ]
+ },
+ "Ag8_chain_periodic_NONE_fixed_6_atoms": {
+  "conserved": 1,
+  "degrees_of_freedom": 5,
+  "variation": [
+   1.6,
+   0.857,
+   0.342,
+   0.107,
+   0.0123,
+   6e-08
+  ],
+  "displacement": [
+   5.32
+  ]
+ },
+ "Ag8_chain_periodic_NONE_fixed_XY_of_all_atoms": {
+  "conserved": 1,
+  "degrees_of_freedom": 7,
+  "variation": [
+   9.14e-07,
+   2.04e-23,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "displacement": [
+   2.83,
+   4.61e-32,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Ag8_chain_periodic_Z_fixed_XY_of_all_atoms": {
+  "conserved": 1,
+  "degrees_of_freedom": 7,
+  "variation": [
+   9.12e-07,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "displacement": [
+   2.83,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "Ag2_periodic_NONE_fixed_1_atom_and_XY_of_the_other": {
+  "conserved": 0,
+  "degrees_of_freedom": 1,
+  "variation": [
+   1.73,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "displacement": [
+   0.0
+  ]
+ },
+ "water8_periodic_NONE_fixed_O_of_1_molecule": {
+  "conserved": 3,
+  "degrees_of_freedom": 66,
+  "variation": [
+   0.982,
+   0.689,
+   0.265,
+   1.53e-07,
+   1.45e-07,
+   8.89e-08
+  ],
+  "displacement": [
+   27.5,
+   24.0,
+   16.7
+  ]
+ },
+ "water8_periodic_NONE_fixed_1_molecule": {
+  "conserved": 0,
+  "degrees_of_freedom": 63,
+  "variation": [
+   1.14,
+   0.989,
+   0.408,
+   0.34,
+   0.166,
+   0.103
+  ],
+  "displacement": []
+ },
+ "water8_periodic_NONE_fixed_Z_of_all_O": {
+  "conserved": 3,
+  "degrees_of_freedom": 61,
+  "variation": [
+   0.78,
+   0.508,
+   0.38,
+   1.88e-07,
+   1.63e-07,
+   1.28e-07
+  ],
+  "displacement": [
+   7.56,
+   5.87,
+   4.85
+  ]
+ },
+ "water8_rigid_periodic_NONE_fixed_O_of_1_molecule": {
+  "conserved": 3,
+  "degrees_of_freedom": 42,
+  "variation": [
+   1.29,
+   0.948,
+   0.305,
+   1.53e-07,
+   1.33e-07,
+   9.55e-08
+  ],
+  "displacement": [
+   27.0,
+   26.6,
+   9.24
+  ]
+ },
+ "water8_periodic_XYZ_fixed_O_of_1_molecule": {
+  "conserved": 0,
+  "degrees_of_freedom": 69,
+  "variation": [
+   1.49,
+   1.17,
+   0.667,
+   0.416,
+   0.327,
+   0.257
+  ],
+  "displacement": []
+ },
+ "water8_periodic_XYZ_fixed_1_molecule": {
+  "conserved": 0,
+  "degrees_of_freedom": 63,
+  "variation": [
+   1.47,
+   0.973,
+   0.902,
+   0.559,
+   0.352,
+   0.249
+  ],
+  "displacement": []
+ },
+ "water8_periodic_XYZ_fixed_Z_of_all_O": {
+  "conserved": 2,
+  "degrees_of_freedom": 62,
+  "variation": [
+   1.56,
+   0.515,
+   0.327,
+   0.21,
+   1.32e-07,
+   1.29e-07
+  ],
+  "displacement": [
+   4.9,
+   4.9
+  ]
+ },
+ "water8_rigid_periodic_XYZ_fixed_O_of_1_molecule": {
+  "conserved": 0,
+  "degrees_of_freedom": 45,
+  "variation": [
+   1.39,
+   0.811,
+   0.656,
+   0.412,
+   0.359,
+   0.286
+  ],
+  "displacement": []
+ },
+ "Ag6N2_xTB_periodic_NONE_fixed_1_Ag": {
+  "conserved": 3,
+  "degrees_of_freedom": 18,
+  "variation": [
+   1.06,
+   0.511,
+   0.269,
+   1.93e-06,
+   7.94e-07,
+   2.86e-07
+  ],
+  "displacement": [
+   12.3,
+   11.9,
+   4.03
+  ]
+ },
+ "Ag6N2_xTB_periodic_NONE_fixed_2_Ag": {
+  "conserved": 1,
+  "degrees_of_freedom": 17,
+  "variation": [
+   1.04,
+   0.772,
+   0.524,
+   0.196,
+   0.0707,
+   5.89e-07
+  ],
+  "displacement": [
+   6.92
+  ]
+ },
+ "Ag6N2_xTB_periodic_NONE_fixed_6_Ag": {
+  "conserved": 1,
+  "degrees_of_freedom": 5,
+  "variation": [
+   1.56,
+   1.22,
+   0.916,
+   0.0505,
+   0.0343,
+   2.55e-07
+  ],
+  "displacement": [
+   1.47
+  ]
+ },
+ "Ag6N2_xTB_periodic_NONE_fixed_6_Ag_CONSTRAINT_INIT": {
+  "conserved": 1,
+  "degrees_of_freedom": 5,
+  "variation": [
+   1.59,
+   1.34,
+   0.654,
+   0.0756,
+   0.0314,
+   3.42e-07
+  ],
+  "displacement": [
+   1.64
+  ]
+ },
+ "Ag16_slab_NOSE_GLOBAL_fixed_2_bottom_layers": {
+  "conserved": 0,
+  "degrees_of_freedom": 24,
+  "variation": [
+   1.29,
+   0.91,
+   0.396,
+   0.295,
+   0.272,
+   0.137
+  ],
+  "displacement": []
+ },
+ "water8_NOSE_GLOBAL_fixed_O_of_2_molecules": {
+  "conserved": 0,
+  "degrees_of_freedom": 66,
+  "variation": [
+   1.47,
+   1.01,
+   0.868,
+   0.466,
+   0.376,
+   0.309
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_NOSE_GLOBAL_fixed_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 36,
+  "variation": [
+   0.536,
+   0.493,
+   0.254,
+   5.76e-07,
+   5.42e-07,
+   2.99e-07
+  ],
+  "displacement": [
+   16.1,
+   16.0,
+   9.36
+  ]
+ },
+ "Ag16_slab_NOSE_MOLECULE_fixed_2_bottom_layers": {
+  "conserved": 0,
+  "degrees_of_freedom": 24,
+  "variation": [
+   1.29,
+   0.91,
+   0.396,
+   0.295,
+   0.272,
+   0.137
+  ],
+  "displacement": []
+ },
+ "water8_NOSE_MOLECULE_fixed_O_of_2_molecules": {
+  "conserved": 0,
+  "degrees_of_freedom": 66,
+  "variation": [
+   1.47,
+   1.01,
+   0.868,
+   0.466,
+   0.376,
+   0.309
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_NOSE_MOLECULE_fixed_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 36,
+  "variation": [
+   0.536,
+   0.493,
+   0.254,
+   5.76e-07,
+   5.42e-07,
+   2.99e-07
+  ],
+  "displacement": [
+   16.1,
+   16.0,
+   9.36
+  ]
+ },
+ "Ag16_slab_NOSE_MASSIVE_fixed_2_bottom_layers": {
+  "conserved": 0,
+  "degrees_of_freedom": 24,
+  "variation": [
+   1.29,
+   0.91,
+   0.396,
+   0.295,
+   0.272,
+   0.137
+  ],
+  "displacement": []
+ },
+ "water8_NOSE_MASSIVE_fixed_O_of_2_molecules": {
+  "conserved": 0,
+  "degrees_of_freedom": 66,
+  "variation": [
+   1.47,
+   1.01,
+   0.868,
+   0.466,
+   0.376,
+   0.309
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_NOSE_MASSIVE_fixed_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 36,
+  "variation": [
+   0.536,
+   0.493,
+   0.254,
+   5.76e-07,
+   5.42e-07,
+   2.99e-07
+  ],
+  "displacement": [
+   16.1,
+   16.0,
+   9.36
+  ]
+ },
+ "Ag16_slab_CSVR_GLOBAL_fixed_2_bottom_layers": {
+  "conserved": 0,
+  "degrees_of_freedom": 24,
+  "variation": [
+   1.29,
+   0.91,
+   0.396,
+   0.295,
+   0.272,
+   0.137
+  ],
+  "displacement": []
+ },
+ "water8_CSVR_GLOBAL_fixed_O_of_2_molecules": {
+  "conserved": 0,
+  "degrees_of_freedom": 66,
+  "variation": [
+   1.47,
+   1.01,
+   0.868,
+   0.466,
+   0.376,
+   0.309
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_CSVR_GLOBAL_fixed_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 36,
+  "variation": [
+   0.536,
+   0.493,
+   0.254,
+   5.76e-07,
+   5.42e-07,
+   2.99e-07
+  ],
+  "displacement": [
+   16.1,
+   16.0,
+   9.36
+  ]
+ },
+ "Ag16_slab_CSVR_MOLECULE_fixed_2_bottom_layers": {
+  "conserved": 0,
+  "degrees_of_freedom": 24,
+  "variation": [
+   1.29,
+   0.91,
+   0.396,
+   0.295,
+   0.272,
+   0.137
+  ],
+  "displacement": []
+ },
+ "water8_CSVR_MOLECULE_fixed_O_of_2_molecules": {
+  "conserved": 0,
+  "degrees_of_freedom": 66,
+  "variation": [
+   1.47,
+   1.01,
+   0.868,
+   0.466,
+   0.376,
+   0.309
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_CSVR_MOLECULE_fixed_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 36,
+  "variation": [
+   0.536,
+   0.493,
+   0.254,
+   5.76e-07,
+   5.42e-07,
+   2.99e-07
+  ],
+  "displacement": [
+   16.1,
+   16.0,
+   9.36
+  ]
+ },
+ "Ag16_slab_CSVR_MASSIVE_fixed_2_bottom_layers": {
+  "conserved": 0,
+  "degrees_of_freedom": 24,
+  "variation": [
+   1.29,
+   0.91,
+   0.396,
+   0.295,
+   0.272,
+   0.137
+  ],
+  "displacement": []
+ },
+ "water8_CSVR_MASSIVE_fixed_O_of_2_molecules": {
+  "conserved": 0,
+  "degrees_of_freedom": 66,
+  "variation": [
+   1.47,
+   1.01,
+   0.868,
+   0.466,
+   0.376,
+   0.309
+  ],
+  "displacement": []
+ },
+ "Ag14_periodic_NONE_CSVR_MASSIVE_fixed_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 36,
+  "variation": [
+   0.536,
+   0.493,
+   0.254,
+   5.76e-07,
+   5.42e-07,
+   2.99e-07
+  ],
+  "displacement": [
+   16.1,
+   16.0,
+   9.36
+  ]
+ },
+ "Ag14_periodic_NONE_nothing_fixed": {
+  "conserved": 6,
+  "degrees_of_freedom": 36,
+  "variation": [
+   6.72e-07,
+   6.54e-07,
+   4.5e-07,
+   3.1e-07,
+   2.02e-07,
+   1.97e-07
+  ],
+  "displacement": [
+   11.5,
+   8.91,
+   7.36,
+   3.88,
+   2.02,
+   1.86
+  ]
+ },
+ "Ag14_periodic_XYZ_nothing_fixed": {
+  "conserved": 3,
+  "degrees_of_freedom": 39,
+  "variation": [
+   0.9,
+   0.623,
+   0.507,
+   3.04e-07,
+   2.93e-07,
+   2.42e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74,
+   3.74
+  ]
+ },
+ "Ag14_periodic_Z_nothing_fixed": {
+  "conserved": 4,
+  "degrees_of_freedom": 38,
+  "variation": [
+   0.68,
+   0.409,
+   4.18e-07,
+   3.4e-07,
+   3.3e-07,
+   1.51e-07
+  ],
+  "displacement": [
+   5.61,
+   3.97,
+   3.74,
+   2.57
+  ]
+ },
+ "Ag14_periodic_XY_nothing_fixed": {
+  "conserved": 3,
+  "degrees_of_freedom": 39,
+  "variation": [
+   0.816,
+   0.573,
+   0.412,
+   2.82e-07,
+   2.46e-07,
+   2.3e-07
+  ],
+  "displacement": [
+   3.74,
+   3.74,
+   3.74
+  ]
+ },
+ "Ag8_chain_periodic_NONE_nothing_fixed": {
+  "conserved": 6,
+  "degrees_of_freedom": 18,
+  "variation": [
+   5.8e-07,
+   5.38e-07,
+   3.16e-07,
+   1.3e-07,
+   1.07e-07,
+   6.29e-08
+  ],
+  "displacement": [
+   9.02,
+   8.92,
+   4.25,
+   2.84,
+   0.684,
+   0.6
+  ]
+ },
+ "water8_periodic_NONE_nothing_fixed": {
+  "conserved": 6,
+  "degrees_of_freedom": 66,
+  "variation": [
+   1.82e-07,
+   1.72e-07,
+   1.2e-07,
+   1.02e-07,
+   7.56e-08,
+   5.25e-08
+  ],
+  "displacement": [
+   17.4,
+   14.9,
+   12.0,
+   5.08,
+   4.4,
+   2.52
+  ]
+ },
+ "water8_periodic_XYZ_nothing_fixed": {
+  "conserved": 3,
+  "degrees_of_freedom": 69,
+  "variation": [
+   0.975,
+   0.639,
+   0.498,
+   1.04e-07,
+   1.01e-07,
+   9.86e-08
+  ],
+  "displacement": [
+   4.9,
+   4.9,
+   4.9
+  ]
+ },
+ "Ag14_periodic_NONE_restrained_1_atom": {
+  "conserved": 3,
+  "degrees_of_freedom": 39,
+  "variation": [
+   0.645,
+   0.579,
+   0.465,
+   6.07e-07,
+   5.81e-07,
+   3.25e-07
+  ],
+  "displacement": [
+   15.9,
+   15.9,
+   9.15
+  ]
+ },
+ "Ag14_periodic_XYZ_restrained_1_atom": {
+  "conserved": 0,
+  "degrees_of_freedom": 42,
+  "variation": [
+   1.01,
+   0.775,
+   0.601,
+   0.494,
+   0.42,
+   0.3
+  ],
+  "displacement": []
+ }
+}

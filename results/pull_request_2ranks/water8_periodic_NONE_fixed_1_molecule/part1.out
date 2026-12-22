@@ -1,0 +1,505 @@
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             87 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               2
+ DBCSR| OMP: Current number of threads                                         1
+ DBCSR| OMP: Max number of threads                                             1
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 17:57:00.368
+ ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+ **    ****   ******    PROGRAM STARTED BY                              user
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3697509
+  **** **  *******  **  PROGRAM STARTED IN /scratch/...
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                   aba92eb989
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
+ CP2K|            nblas libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-22 17:07:14
+ CP2K| Program compiled on                                                login3
+ CP2K| Program compiled with                                  GCC version 14.3.0
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in    /scratch/...
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
+ CP2K| Input file name        /scratch/...
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                           BASIS_SET
+ GLOBAL| Potential file name                                           POTENTIAL
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                      part1
+ GLOBAL| Run type                                                             MD
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             2
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            526933628     526933628     526933628     526933628
+ MEMORY| MemFree             139027296     139027296     139027296     139027296
+ MEMORY| Buffers                   564           564           564           564
+ MEMORY| Cached               57484072      57484072      57484072      57484072
+ MEMORY| Slab                 35421028      35421028      35421028      35421028
+ MEMORY| SReclaimable         29468928      29468928      29468928      29468928
+ MEMORY| MemLikelyFree       215815984     215815984     215815984     215815984
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+
+
+                      ************* ******** ***********   
+                     ************* **********************  
+                     ****     **** ****      ***********   
+                     ******** ****  *******     ****       
+                     *******  ****   *******   ****        
+                     ****     ****       ****  ****        
+                     ****     **** **********  ****        
+                      ****     **** ********    ****       
+                     FRONTIERS IN SIMULATION TECHNOLOGY    
+                                                           
+                        C.J. Mundy, S. Balasubramanian,    
+                     Ken Bagchi, J. Hutter, Ari Seitsonen  
+                      IFW Kuo, T. Laino, J. VandeVondele   
+                                 Version 1.0               
+
+                                                           
+
+ EWALD|                                                                 not used
+
+ GENERATE|  Preliminary Number of Bonds generated:                            16
+ GENERATE|  Achieved consistency in connectivity generation.
+ GENERATE|  Number of Bonds generated:                                        16
+ GENERATE|  Preliminary Number of Bends generated:                             8
+ GENERATE|  Number of Bends generated:                                         8
+ GENERATE|  Number of UB generated:                                            8
+ GENERATE|  Preliminary Number of Torsions generated:                          0
+
+ FORCEFIELD| WARNING: A non Critical ForceField parameter is missing! CP2K GOES!
+ FORCEFIELD| Non critical parameters are:Urey-Bradley,Torsions,Impropers, Opbends and 1-4
+ FORCEFIELD| All missing parameters will not contribute to the potential energy!
+ FORCEFIELD| Activate the print key FF_INFO to have a list of missing parameters
+
+
+ FORCEFIELD| Total charge of the classical system:                  0.0000000000
+
+ FORCEFIELD| WARNING: A non Critical ForceField parameter is missing! CP2K GOES!
+ FORCEFIELD| Non critical parameters are:Urey-Bradley,Torsions,Impropers, Opbends and 1-4
+ FORCEFIELD| All missing parameters will not contribute to the potential energy!
+ FORCEFIELD| Activate the print key FF_INFO to have a list of missing parameters
+
+
+ SPLINE_INFO| Generating 3 splines for NONBONDED14 interactions 
+              Due to 2 different atomic kinds
+  ...1  ...2  ...3
+ SPLINE_INFO| Number of unique splines computed:            1
+
+ SPLINE_INFO| Generating 3 splines for NONBONDED interactions 
+              Due to 2 different atomic kinds
+  ...1  ...2  ...3
+ SPLINE_INFO| Number of unique splines computed:            2
+
+ MD_PAR| Molecular dynamics protocol (MD input parameters)
+ MD_PAR| Ensemble type                                                       NVE
+ MD_PAR| Number of time steps                                                 10
+ MD_PAR| Time step [fs]                                                 0.500000
+ MD_PAR| Temperature [K]                                              300.000000
+ MD_PAR| Temperature tolerance [K]                                      0.000000
+ MD_PAR| Constraints activated
+ MD_PAR| Tolerance for shake                                            0.000001
+ MD_PAR| Print MD information every                                    1 step(s)
+ MD_PAR| File type   Print frequency [steps]                          File names
+ MD_PAR| Coordinates    1000000                                  part1-pos-1.xyz
+ MD_PAR| Velocities     1000000                                  part1-vel-1.xyz
+ MD_PAR| Energies             1                                     part1-1.ener
+ MD_PAR| Dump                10                                  part1-1.restart
+
+ ROT| Rotational analysis information
+ ROT| Principal axes and moments of inertia [a.u.]
+ ROT|                           1                   2                   3
+ ROT| Eigenvalues      4.45294244722E+06   4.50980901535E+06   4.58395135357E+06
+ ROT|      x              0.608236997713      0.279737221496      0.742828944996
+ ROT|      y              0.299619129504     -0.947522251075      0.111489734739
+ ROT|      z             -0.735034782747     -0.154753580336      0.660132712054
+ ROT| Number of rotovibrational vectors                                        6
+
+ DOF| Calculation of degrees of freedom
+ DOF| Number of atoms                                                         24
+ DOF| Number of intramolecular constraints                                     9
+ DOF| Number of intermolecular constraints                                     0
+ DOF| Invariants (translations + rotations)                                    0
+ DOF| Degrees of freedom                                                      63
+
+ DOF| Restraints information
+ DOF| Number of intramolecular restraints                                      0
+ DOF| Number of intermolecular restraints                                      0
+
+ MD_VEL| Velocities initialization
+ MD_VEL| Initial temperature [K]                                      300.000000
+ MD_VEL| COM velocity             0.0000000000    -0.0000000000    -0.0000000000
+ MD_VEL| COM position             6.1586732176     6.1903184861     6.1654983801
+ MD_VEL| Angular velocity         0.0000252654    -0.0000132574     0.0000201397
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.023979684954194
+
+ MD_INI| MD initialization
+ MD_INI| Potential energy [hartree]                          -0.239796849542E-01
+ MD_INI| Kinetic energy [hartree]                             0.299264049941E-01
+ MD_INI| Temperature [K]                                              300.000000
+ MD_INI| Cell volume [bohr^3]                                 1.822050337434E+05
+ MD_INI| Cell volume [ang^3]                                  2.700000000000E+04
+ MD_INI| Cell lengths [bohr]      5.66917840E+01  5.66917840E+01  5.66917840E+01
+ MD_INI| Cell lengths [ang]       3.00000000E+01  3.00000000E+01  3.00000000E+01
+ MD_INI| Cell angles [deg]        9.00000000E+01  9.00000000E+01  9.00000000E+01
+
+ --------------------------
+ MD STEP:            1 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.022268005429762
+
+ MD| ***************************************************************************
+ MD| Step number                                                               1
+ MD| Time [fs]                                                          0.500000
+ MD| Conserved quantity [hartree]                             0.601435536051E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.002359             0.002359
+ MD| Energy drift per atom [K]           0.889896648402E+00   0.000000000000E+00
+ MD| Potential energy [hartree]         -0.222680054298E-01  -0.222680054298E-01
+ MD| Kinetic energy [hartree]            0.282823607903E-01   0.282823607903E-01
+ MD| Temperature [K]                             283.519128           283.519128
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     591
+
+ --------------------------
+ MD STEP:            2 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.018842684556821
+
+ MD| ***************************************************************************
+ MD| Step number                                                               2
+ MD| Time [fs]                                                          1.000000
+ MD| Conserved quantity [hartree]                             0.618004557545E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001404             0.001882
+ MD| Energy drift per atom [K]           0.306992870197E+01   0.153496435098E+01
+ MD| Potential energy [hartree]         -0.188426845568E-01  -0.205553449933E-01
+ MD| Kinetic energy [hartree]            0.250227301323E-01   0.266525454613E-01
+ MD| Temperature [K]                             250.842660           267.180894
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:            3 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.016205770336995
+
+ MD| ***************************************************************************
+ MD| Step number                                                               3
+ MD| Time [fs]                                                          1.500000
+ MD| Conserved quantity [hartree]                             0.630020156619E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001326             0.001696
+ MD| Energy drift per atom [K]           0.465085435486E+01   0.257359435227E+01
+ MD| Potential energy [hartree]         -0.162057703370E-01  -0.191054867745E-01
+ MD| Kinetic energy [hartree]            0.225059719032E-01   0.252703542752E-01
+ MD| Temperature [K]                             225.613186           253.324991
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:            4 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.016175905692561
+
+ MD| ***************************************************************************
+ MD| Step number                                                               4
+ MD| Time [fs]                                                          2.000000
+ MD| Conserved quantity [hartree]                             0.627172009643E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001670             0.001690
+ MD| Energy drift per atom [K]           0.427611576788E+01   0.299922470618E+01
+ MD| Potential energy [hartree]         -0.161759056926E-01  -0.183730915040E-01
+ MD| Kinetic energy [hartree]            0.224476257890E-01   0.245646721537E-01
+ MD| Temperature [K]                             225.028290           246.250816
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:            5 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.018332807420097
+
+ MD| ***************************************************************************
+ MD| Step number                                                               5
+ MD| Time [fs]                                                          2.500000
+ MD| Conserved quantity [hartree]                             0.612295392221E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001326             0.001617
+ MD| Energy drift per atom [K]           0.231875800603E+01   0.286313136615E+01
+ MD| Potential energy [hartree]         -0.183328074201E-01  -0.183650346872E-01
+ MD| Kinetic energy [hartree]            0.244557613423E-01   0.245428899914E-01
+ MD| Temperature [K]                             245.159029           246.032459
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:            6 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.020440448832613
+
+ MD| ***************************************************************************
+ MD| Step number                                                               6
+ MD| Time [fs]                                                          3.000000
+ MD| Conserved quantity [hartree]                             0.598808417497E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001349             0.001572
+ MD| Energy drift per atom [K]           0.544239383260E+00   0.247664936900E+01
+ MD| Potential energy [hartree]         -0.204404488326E-01  -0.187109370448E-01
+ MD| Kinetic energy [hartree]            0.264285330076E-01   0.248571638274E-01
+ MD| Temperature [K]                             264.935260           249.182926
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:            7 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.020464627847057
+
+ MD| ***************************************************************************
+ MD| Step number                                                               7
+ MD| Time [fs]                                                          3.500000
+ MD| Conserved quantity [hartree]                             0.598769495938E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001407             0.001549
+ MD| Energy drift per atom [K]           0.539118365900E+00   0.219985922570E+01
+ MD| Potential energy [hartree]         -0.204646278471E-01  -0.189614643023E-01
+ MD| Kinetic energy [hartree]            0.264523228064E-01   0.250850436816E-01
+ MD| Temperature [K]                             265.173744           251.467328
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:            8 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.018388459807183
+
+ MD| ***************************************************************************
+ MD| Step number                                                               8
+ MD| Time [fs]                                                          4.000000
+ MD| Conserved quantity [hartree]                             0.612166707210E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001563             0.001551
+ MD| Energy drift per atom [K]           0.230182656278E+01   0.221260514283E+01
+ MD| Potential energy [hartree]         -0.183884598072E-01  -0.188898387404E-01
+ MD| Kinetic energy [hartree]            0.245101268793E-01   0.250131790813E-01
+ MD| Temperature [K]                             245.704022           250.746915
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:            9 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.016213735459771
+
+ MD| ***************************************************************************
+ MD| Step number                                                               9
+ MD| Time [fs]                                                          4.500000
+ MD| Conserved quantity [hartree]                             0.626951011632E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001774             0.001575
+ MD| Energy drift per atom [K]           0.424703844751E+01   0.243865328780E+01
+ MD| Potential energy [hartree]         -0.162137354598E-01  -0.185924939314E-01
+ MD| Kinetic energy [hartree]            0.224832455761E-01   0.247320753585E-01
+ MD| Temperature [K]                             225.385364           247.928965
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ --------------------------
+ MD STEP:           10 / 10
+ --------------------------
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.016152069696149
+
+ MD| ***************************************************************************
+ MD| Step number                                                              10
+ MD| Time [fs]                                                          5.000000
+ MD| Conserved quantity [hartree]                             0.629774331105E-02
+ MD| ---------------------------------------------------------------------------
+ MD|                                          Instantaneous             Averages
+ MD| CPU time per MD step [s]                      0.001833             0.001601
+ MD| Energy drift per atom [K]           0.461851041106E+01   0.265663900012E+01
+ MD| Potential energy [hartree]         -0.161520696961E-01  -0.183484515079E-01
+ MD| Kinetic energy [hartree]            0.224498130072E-01   0.245038491234E-01
+ MD| Temperature [K]                             225.050216           245.641090
+ MD| ***************************************************************************
+ MD| Estimated peak process memory after this step [MiB]                     592
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                DBCSR STATISTICS                             -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ COUNTER                                    TOTAL       BLAS       SMM       ACC
+ flops inhomo. stacks                           0       0.0%      0.0%      0.0%
+ flops total                         0.000000E+00       0.0%      0.0%      0.0%
+ flops max/rank                      0.000000E+00       0.0%      0.0%      0.0%
+ matmuls inhomo. stacks                         0       0.0%      0.0%      0.0%
+ matmuls total                                  0       0.0%      0.0%      0.0%
+ number of processed stacks                     0       0.0%      0.0%      0.0%
+ average stack size                                     0.0       0.0       0.0
+ marketing flops                     0.000000E+00
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                      DBCSR MESSAGE PASSING PERFORMANCE                      -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast                1                     12.
+ MP_Allreduce           19                     21.
+ -------------------------------------------------------------------------------
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                             FFT TIMING REPORT                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ ROUTINE                          CALLS           SELF TIME          TOTAL TIME
+                                          AVERAGE   MAXIMUM   AVERAGE   MAXIMUM
+ -------------------------------------------------------------------------------
+
+ MEMORY| Estimated peak process memory [MiB]                                 592
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                         MESSAGE PASSING PERFORMANCE                         -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+
+ ROUTINE             CALLS      AVE VOLUME [Bytes]
+ MP_Bcast               10                      4.
+ MP_Allreduce          154                    169.
+ -------------------------------------------------------------------------------
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                           R E F E R E N C E S                               -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2026.2 (Development Version), the CP2K developers group (2026).
+ CP2K is freely available from https://www.cp2k.org/ .
+ 
+ M. Iannuzzi, J. Wilhelm, F. Stein, A. Bussy, H. Elgabarty, D. Golze, A. Hehn, 
+ M. Graml, S. Marek, B. Sertcan Gökmen, C. Schran, H. Forbert, R. Z. 
+ Khaliullin, A. Kozhevnikov, M. Taillefumier, R. Meli, V. V. Rybkin, M. Brehm, 
+ R. Schade, O. Schütt, J. V. Pototschnig, H. Mirhosseini, A. Knüpfer, D. Marx, 
+ M. Krack, J. Hutter, T. D. Kühne.
+ J. Phys. Chem. B 130, 1237-1310 (2026).
+ The CP2K Program Package Made Simple.
+ https://doi.org/10.1021/acs.jpcb.5c05851
+
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.002    0.002    0.024    0.024
+ qs_mol_dyn_low                       1  2.0    0.002    0.002    0.019    0.020
+ md_write_output                     11  3.9    0.007    0.015    0.008    0.015
+ velocity_verlet                     10  3.0    0.000    0.000    0.008    0.015
+ md_output                           10  3.0    0.000    0.000    0.008    0.014
+ mp_sum_dm                           52  4.8    0.007    0.014    0.007    0.014
+ update_particle_set                 20  4.0    0.000    0.000    0.007    0.014
+ mp_max_l                            34  2.8    0.001    0.002    0.001    0.002
+ fist_create_force_env                1  2.0    0.000    0.000    0.001    0.001
+ fist_init                            1  3.0    0.000    0.000    0.001    0.001
+ write_restart                       10  4.0    0.001    0.001    0.001    0.001
+ topology_control                     1  4.0    0.000    0.000    0.001    0.001
+ fist_calc_energy_force              11  3.9    0.000    0.000    0.001    0.001
+ connectivity_control                 1  5.0    0.000    0.000    0.001    0.001
+ mp_max_i                           512  1.8    0.000    0.001    0.000    0.001
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 0
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 17:57:07.962
+ ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+ **    ****   ******    PROGRAM RAN BY                                  user
+ ***** **    ** ** **   PROGRAM PROCESS ID                               3697509
+  **** **  *******  **  PROGRAM STOPPED IN /scratch/...

@@ -1,0 +1,2782 @@
+[
+ {
+  "name": "Ag14_periodic_NONE_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_2_atoms",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_3_atoms_on_a_line",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     9,
+     7
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_3_atoms_not_on_a_line",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_10_atoms",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_13_atoms_one_free",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_X_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "X",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_Y_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "Y",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_Z_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "Z",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_XY_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XY",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_XZ_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_YZ_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "YZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_Z_of_bottom_layer",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_XY_of_bottom_layer",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_XY_of_2_atoms_same_x_and_y",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_XY_of_2_atoms_different_y",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_X_of_1_atom_Y_of_another",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "X",
+    [
+     1
+    ]
+   ],
+   [
+    "Y",
+    [
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_1_atom_and_Z_of_another",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     2
+    ]
+   ],
+   [
+    "Z",
+    [
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_1_atom_and_XY_of_another_same_x_and_y",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     2
+    ]
+   ],
+   [
+    "XY",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_fixed_Z_of_all_atoms",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_2_atoms",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_3_atoms_on_a_line",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     9,
+     7
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_3_atoms_not_on_a_line",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_10_atoms",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_13_atoms_one_free",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_X_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "X",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_Y_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "Y",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_Z_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "Z",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_XY_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XY",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_XZ_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_YZ_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "YZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_Z_of_bottom_layer",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_XY_of_bottom_layer",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_XY_of_2_atoms_same_x_and_y",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_XY_of_2_atoms_different_y",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_X_of_1_atom_Y_of_another",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "X",
+    [
+     1
+    ]
+   ],
+   [
+    "Y",
+    [
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_1_atom_and_Z_of_another",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     2
+    ]
+   ],
+   [
+    "Z",
+    [
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_1_atom_and_XY_of_another_same_x_and_y",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     2
+    ]
+   ],
+   [
+    "XY",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_fixed_Z_of_all_atoms",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_2_atoms",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_10_atoms",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_X_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "X",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_Z_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "Z",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_XY_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "XY",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_Z_of_bottom_layer",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_fixed_XY_of_2_atoms_same_x_and_y",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_2_atoms",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_10_atoms",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_X_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "X",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_Z_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "Z",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_XY_of_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "XY",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_Z_of_bottom_layer",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     3,
+     5,
+     7,
+     9
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_fixed_XY_of_2_atoms_same_x_and_y",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag2_periodic_NONE_fixed_1_atom",
+  "system": "Ag2",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 2
+ },
+ {
+  "name": "Ag2_periodic_NONE_fixed_Z_of_1_atom",
+  "system": "Ag2",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "Z",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 2
+ },
+ {
+  "name": "Ag2_periodic_NONE_fixed_Z_of_2_atoms",
+  "system": "Ag2",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 2
+ },
+ {
+  "name": "Ag2_periodic_XYZ_fixed_1_atom",
+  "system": "Ag2",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 2
+ },
+ {
+  "name": "Ag2_periodic_XYZ_fixed_Z_of_1_atom",
+  "system": "Ag2",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "Z",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 2
+ },
+ {
+  "name": "Ag2_periodic_XYZ_fixed_Z_of_2_atoms",
+  "system": "Ag2",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 2
+ },
+ {
+  "name": "Ag8_chain_periodic_NONE_fixed_6_atoms",
+  "system": "Ag8",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 8
+ },
+ {
+  "name": "Ag8_chain_periodic_NONE_fixed_XY_of_all_atoms",
+  "system": "Ag8",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 8
+ },
+ {
+  "name": "Ag8_chain_periodic_Z_fixed_XY_of_all_atoms",
+  "system": "Ag8",
+  "abc": [
+   40.0,
+   40.0,
+   23.2
+  ],
+  "periodic": "Z",
+  "fixed": [
+   [
+    "XY",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 8
+ },
+ {
+  "name": "Ag2_periodic_NONE_fixed_1_atom_and_XY_of_the_other",
+  "system": "Ag2",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ],
+   [
+    "XY",
+    [
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 2
+ },
+ {
+  "name": "water8_periodic_NONE_fixed_O_of_1_molecule",
+  "system": "water8",
+  "abc": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "water8_periodic_NONE_fixed_1_molecule",
+  "system": "water8",
+  "abc": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "water8_periodic_NONE_fixed_Z_of_all_O",
+  "system": "water8",
+  "abc": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "water8_rigid_periodic_NONE_fixed_O_of_1_molecule",
+  "system": "water8",
+  "abc": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "rigid_water": true,
+  "natom": 24
+ },
+ {
+  "name": "water8_periodic_XYZ_fixed_O_of_1_molecule",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "water8_periodic_XYZ_fixed_1_molecule",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "water8_periodic_XYZ_fixed_Z_of_all_O",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "Z",
+    [
+     1,
+     4,
+     7,
+     10,
+     13,
+     16,
+     19,
+     22
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "water8_rigid_periodic_XYZ_fixed_O_of_1_molecule",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "rigid_water": true,
+  "natom": 24
+ },
+ {
+  "name": "Ag6N2_xTB_periodic_NONE_fixed_1_Ag",
+  "system": "Ag6N2",
+  "abc": [
+   20.0,
+   20.0,
+   35.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 8000,
+  "natom": 8
+ },
+ {
+  "name": "Ag6N2_xTB_periodic_NONE_fixed_2_Ag",
+  "system": "Ag6N2",
+  "abc": [
+   20.0,
+   20.0,
+   35.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 8000,
+  "natom": 8
+ },
+ {
+  "name": "Ag6N2_xTB_periodic_NONE_fixed_6_Ag",
+  "system": "Ag6N2",
+  "abc": [
+   20.0,
+   20.0,
+   35.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 8000,
+  "natom": 8
+ },
+ {
+  "name": "Ag6N2_xTB_periodic_NONE_fixed_6_Ag_CONSTRAINT_INIT",
+  "system": "Ag6N2",
+  "abc": [
+   20.0,
+   20.0,
+   35.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 8000,
+  "constraint_init": true,
+  "natom": 8
+ },
+ {
+  "name": "Ag16_slab_NOSE_GLOBAL_fixed_2_bottom_layers",
+  "system": "Ag16",
+  "abc": [
+   5.778900879925177,
+   5.778900879925177,
+   25.0
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "NOSE",
+  "region": "GLOBAL",
+  "natom": 16
+ },
+ {
+  "name": "water8_NOSE_GLOBAL_fixed_O_of_2_molecules",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "thermostat": "NOSE",
+  "region": "GLOBAL",
+  "natom": 24
+ },
+ {
+  "name": "Ag14_periodic_NONE_NOSE_GLOBAL_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "NOSE",
+  "region": "GLOBAL",
+  "natom": 14
+ },
+ {
+  "name": "Ag16_slab_NOSE_MOLECULE_fixed_2_bottom_layers",
+  "system": "Ag16",
+  "abc": [
+   5.778900879925177,
+   5.778900879925177,
+   25.0
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "NOSE",
+  "region": "MOLECULE",
+  "natom": 16
+ },
+ {
+  "name": "water8_NOSE_MOLECULE_fixed_O_of_2_molecules",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "thermostat": "NOSE",
+  "region": "MOLECULE",
+  "natom": 24
+ },
+ {
+  "name": "Ag14_periodic_NONE_NOSE_MOLECULE_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "NOSE",
+  "region": "MOLECULE",
+  "natom": 14
+ },
+ {
+  "name": "Ag16_slab_NOSE_MASSIVE_fixed_2_bottom_layers",
+  "system": "Ag16",
+  "abc": [
+   5.778900879925177,
+   5.778900879925177,
+   25.0
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "NOSE",
+  "region": "MASSIVE",
+  "natom": 16
+ },
+ {
+  "name": "water8_NOSE_MASSIVE_fixed_O_of_2_molecules",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "thermostat": "NOSE",
+  "region": "MASSIVE",
+  "natom": 24
+ },
+ {
+  "name": "Ag14_periodic_NONE_NOSE_MASSIVE_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "NOSE",
+  "region": "MASSIVE",
+  "natom": 14
+ },
+ {
+  "name": "Ag16_slab_CSVR_GLOBAL_fixed_2_bottom_layers",
+  "system": "Ag16",
+  "abc": [
+   5.778900879925177,
+   5.778900879925177,
+   25.0
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "CSVR",
+  "region": "GLOBAL",
+  "natom": 16
+ },
+ {
+  "name": "water8_CSVR_GLOBAL_fixed_O_of_2_molecules",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "thermostat": "CSVR",
+  "region": "GLOBAL",
+  "natom": 24
+ },
+ {
+  "name": "Ag14_periodic_NONE_CSVR_GLOBAL_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "CSVR",
+  "region": "GLOBAL",
+  "natom": 14
+ },
+ {
+  "name": "Ag16_slab_CSVR_MOLECULE_fixed_2_bottom_layers",
+  "system": "Ag16",
+  "abc": [
+   5.778900879925177,
+   5.778900879925177,
+   25.0
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "CSVR",
+  "region": "MOLECULE",
+  "natom": 16
+ },
+ {
+  "name": "water8_CSVR_MOLECULE_fixed_O_of_2_molecules",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "thermostat": "CSVR",
+  "region": "MOLECULE",
+  "natom": 24
+ },
+ {
+  "name": "Ag14_periodic_NONE_CSVR_MOLECULE_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "CSVR",
+  "region": "MOLECULE",
+  "natom": 14
+ },
+ {
+  "name": "Ag16_slab_CSVR_MASSIVE_fixed_2_bottom_layers",
+  "system": "Ag16",
+  "abc": [
+   5.778900879925177,
+   5.778900879925177,
+   25.0
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "CSVR",
+  "region": "MASSIVE",
+  "natom": 16
+ },
+ {
+  "name": "water8_CSVR_MASSIVE_fixed_O_of_2_molecules",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1,
+     4
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "thermostat": "CSVR",
+  "region": "MASSIVE",
+  "natom": 24
+ },
+ {
+  "name": "Ag14_periodic_NONE_CSVR_MASSIVE_fixed_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ]
+   ]
+  ],
+  "group": "fixed atoms",
+  "ensemble": "NVT",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "thermostat": "CSVR",
+  "region": "MASSIVE",
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_NONE_nothing_fixed",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_nothing_fixed",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_Z_nothing_fixed",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   8.2
+  ],
+  "periodic": "Z",
+  "fixed": [],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XY_nothing_fixed",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   40.0
+  ],
+  "periodic": "XY",
+  "fixed": [],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag8_chain_periodic_NONE_nothing_fixed",
+  "system": "Ag8",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 8
+ },
+ {
+  "name": "water8_periodic_NONE_nothing_fixed",
+  "system": "water8",
+  "abc": [
+   30.0,
+   30.0,
+   30.0
+  ],
+  "periodic": "NONE",
+  "fixed": [],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "water8_periodic_XYZ_nothing_fixed",
+  "system": "water8",
+  "abc": [
+   6.8,
+   6.8,
+   6.8
+  ],
+  "periodic": "XYZ",
+  "fixed": [],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 0.5,
+  "steps_momenta": 4000,
+  "natom": 24
+ },
+ {
+  "name": "Ag14_periodic_NONE_restrained_1_atom",
+  "system": "Ag14",
+  "abc": [
+   40.0,
+   40.0,
+   40.0
+  ],
+  "periodic": "NONE",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ],
+    0.05
+   ]
+  ],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ },
+ {
+  "name": "Ag14_periodic_XYZ_restrained_1_atom",
+  "system": "Ag14",
+  "abc": [
+   8.2,
+   8.2,
+   8.2
+  ],
+  "periodic": "XYZ",
+  "fixed": [
+   [
+    "XYZ",
+    [
+     1
+    ],
+    0.05
+   ]
+  ],
+  "group": "unchanged",
+  "ensemble": "NVE",
+  "temperature": 300,
+  "timestep": 4.0,
+  "steps_momenta": 1000,
+  "natom": 14
+ }
+]

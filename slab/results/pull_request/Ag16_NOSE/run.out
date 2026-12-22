@@ -1,0 +1,465 @@
+ DBCSR| CPU Multiplication driver                                           XSMM (U)
+ DBCSR| Multrec recursion limit                                              512 (U)
+ DBCSR| Multiplication stack size                                           1000 (D)
+ DBCSR| Maximum elements for images                                    UNLIMITED (U)
+ DBCSR| Multiplicative factor virtual images                                   1 (U)
+ DBCSR| Use multiplication densification                                       T (D)
+ DBCSR| Multiplication size stacks                                             3 (U)
+ DBCSR| Use memory pool for CPU allocation                                     F (U)
+ DBCSR| Number of 3D layers                                               SINGLE (U)
+ DBCSR| Use MPI memory allocation                                              F (U)
+ DBCSR| Use RMA algorithm                                                      F (U)
+ DBCSR| Use Communication thread                                               T (U)
+ DBCSR| Communication thread load                                             87 (D)
+ DBCSR| MPI: My process id                                                     0
+ DBCSR| MPI: Number of processes                                               1
+ DBCSR| OMP: Current number of threads                                         1
+ DBCSR| OMP: Max number of threads                                             1
+ DBCSR| Split modifier for TAS multiplication algorithm                  1.0E+00 (U)
+
+
+  **** **** ******  **  PROGRAM STARTED AT               2026-12-22 18:43:13.353
+ ***** ** ***  *** **   PROGRAM STARTED ON                                login4
+ **    ****   ******    PROGRAM STARTED BY                              user
+ ***** **    ** ** **   PROGRAM PROCESS ID                                525243
+  **** **  *******  **  PROGRAM STARTED IN /scratch/...
+
+ CP2K| version string:                 CP2K version 2026.2 (Development Version)
+ CP2K| source code revision number:                                   aba92eb989
+ CP2K| cp2kflags: omp libint fftw3 libxc libxc_gpu parallel scalapack spglib ope
+ CP2K|            nblas libwignernj
+ CP2K| is freely available from                            https://www.cp2k.org/
+ CP2K| Program compiled at                                   2026-12-22 17:07:14
+ CP2K| Program compiled on                                                login3
+ CP2K| Program compiled with                                  GCC version 14.3.0
+ CP2K| Program compiled for                                               x86_64
+ CP2K| Program compiled in    /scratch/...
+ CP2K| Program executable     /scratch/...
+ CP2K| Data directory path    /scratch/...
+ CP2K| Input file name        /scratch/...
+
+ GLOBAL| Force Environment number                                              1
+ GLOBAL| Basis set file name                                           BASIS_SET
+ GLOBAL| Potential file name                                           POTENTIAL
+ GLOBAL| MM Potential file name                                     MM_POTENTIAL
+ GLOBAL| Coordinate file name                                      __STD_INPUT__
+ GLOBAL| Method name                                                        CP2K
+ GLOBAL| Project name                                                  Ag16_NOSE
+ GLOBAL| Run type                                                             MD
+ GLOBAL| FFT library                                                     DEFAULT
+ GLOBAL| Diagonalization library                                       ScaLAPACK
+ GLOBAL| Cholesky decomposition library                                ScaLAPACK
+ GLOBAL| DGEMM library                                                      BLAS
+ GLOBAL| Direct generalized diagonalization                            automatic
+ GLOBAL| Orthonormality check for eigenvectors                          DISABLED
+ GLOBAL| Matrix multiplication library                                 ScaLAPACK
+ GLOBAL| All-to-all communication in single precision                          F
+ GLOBAL| Grid backend                                                       AUTO
+ GLOBAL| Global print level                                                  LOW
+ GLOBAL| MPI I/O enabled                                                       T
+ GLOBAL| Total number of message passing processes                             1
+ GLOBAL| Number of distributed systems (nodes)                                 1
+ GLOBAL| Number of threads for this process                                    1
+ GLOBAL| This output is from process                                           0
+ GLOBAL| OpenMP stack size per thread (OMP_STACKSIZE)                    default
+ GLOBAL| CPU model name                          AMD EPYC 9655 96-Core Processor
+
+ MEMORY| system memory details [Kb]
+ MEMORY|                        rank 0           min           max       average
+ MEMORY| MemTotal            526933628     526933628     526933628     526933628
+ MEMORY| MemFree             180049404     180049404     180049404     180049404
+ MEMORY| Buffers                   564           564           564           564
+ MEMORY| Cached               52650684      52650684      52650684      52650684
+ MEMORY| Slab                 35391344      35391344      35391344      35391344
+ MEMORY| SReclaimable         29434532      29434532      29434532      29434532
+ MEMORY| MemLikelyFree       251991548     251991548     251991548     251991548
+
+ GLOBAL| FFT backend in use                                                 FFTW
+ GLOBAL| FFTW guru interface                                                   T
+
+
+                      ************* ******** ***********   
+                     ************* **********************  
+                     ****     **** ****      ***********   
+                     ******** ****  *******     ****       
+                     *******  ****   *******   ****        
+                     ****     ****       ****  ****        
+                     ****     **** **********  ****        
+                      ****     **** ********    ****       
+                     FRONTIERS IN SIMULATION TECHNOLOGY    
+                                                           
+                        C.J. Mundy, S. Balasubramanian,    
+                     Ken Bagchi, J. Hutter, Ari Seitsonen  
+                      IFW Kuo, T. Laino, J. VandeVondele   
+                                 Version 1.0               
+
+                                                           
+
+ EWALD|                                                                 not used
+
+ GENERATE|  Preliminary Number of Bonds generated:                             0
+ GENERATE|  Achieved consistency in connectivity generation.
+
+ FORCEFIELD| Total charge of the classical system:                  0.0000000000
+
+ FORCEFIELD| WARNING: A non Critical ForceField parameter is missing! CP2K GOES!
+ FORCEFIELD| Non critical parameters are:Urey-Bradley,Torsions,Impropers, Opbends and 1-4
+ FORCEFIELD| All missing parameters will not contribute to the potential energy!
+ FORCEFIELD| Activate the print key FF_INFO to have a list of missing parameters
+
+
+ SPLINE_INFO| Generating 1 splines for NONBONDED14 interactions 
+              Due to 1 different atomic kinds
+  ...1
+ SPLINE_INFO| Number of unique splines computed:            1
+
+ SPLINE_INFO| Generating 1 splines for NONBONDED interactions 
+              Due to 1 different atomic kinds
+  ...1
+ SPLINE_INFO| Number of unique splines computed:            1
+
+ MD_PAR| Molecular dynamics protocol (MD input parameters)
+ MD_PAR| Ensemble type                                                       NVT
+ MD_PAR| Number of time steps                                            2000000
+ MD_PAR| Time step [fs]                                                 5.000000
+ MD_PAR| Temperature [K]                                              300.000000
+ MD_PAR| Temperature tolerance [K]                                      0.000000
+ MD_PAR| Constraints activated
+ MD_PAR| Tolerance for shake                                            0.000001
+ MD_PAR| Print MD information every                               100000 step(s)
+ MD_PAR| File type   Print frequency [steps]                          File names
+ MD_PAR| Coordinates          1                              Ag16_NOSE-pos-1.xyz
+ MD_PAR| Velocities           1                              Ag16_NOSE-vel-1.xyz
+ MD_PAR| Energies            10                                 Ag16_NOSE-1.ener
+ MD_PAR| Dump                20                              Ag16_NOSE-1.restart
+
+ ROT| Rotational analysis information
+ ROT| Principal axes and moments of inertia [a.u.]
+ ROT|                           1                   2                   3
+ ROT| Eigenvalues      5.37682116375E+07   8.69314368133E+07   9.37997656334E+07
+ ROT|      x              0.270598050082      0.653281482435     -0.707106781187
+ ROT|      y              0.270598050082      0.653281482435      0.707106781187
+ ROT|      z              0.923879532506     -0.382683432377     -0.000000000000
+ ROT| Number of rotovibrational vectors                                        6
+
+ DOF| Calculation of degrees of freedom
+ DOF| Number of atoms                                                         16
+ DOF| Number of intramolecular constraints                                    24
+ DOF| Number of intermolecular constraints                                     0
+ DOF| Invariants (translations + rotations)                                    0
+ DOF| Degrees of freedom                                                      24
+
+ DOF| Restraints information
+ DOF| Number of intramolecular restraints                                      0
+ DOF| Number of intermolecular restraints                                      0
+
+ THERMOSTAT| Thermostat information for PARTICLES
+ THERMOSTAT| Type of thermostat                               Nose-Hoover-Chains
+ THERMOSTAT| Nose-Hoover-Chain length                                          3
+ THERMOSTAT| Nose-Hoover-Chain time constant [fs]                     200.000000
+ THERMOSTAT| Order of Yoshida integrator                                       3
+ THERMOSTAT| Number of multiple time steps                                     2
+ THERMOSTAT| Initial potential energy                         0.000000000000E+00
+ THERMOSTAT| Initial kinetic energy                           0.475022301493E-03
+ THERMOSTAT| End of thermostat information for PARTICLES
+
+ MD_VEL| Velocities initialization
+ MD_VEL| Initial temperature [K]                                      300.000000
+ MD_VEL| COM velocity            -0.0000000000     0.0000000000    -0.0000000000
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.744331780550834
+
+ MD_INI| MD initialization
+ MD_INI| Potential energy [hartree]                          -0.744331780551E+00
+ MD_INI| Kinetic energy [hartree]                             0.114005352358E-01
+ MD_INI| Temperature [K]                                              300.000000
+ MD_INI| Cell volume [bohr^3]                                 6.760960062736E+03
+ MD_INI| Cell volume [ang^3]                                  1.001870903034E+03
+ MD_INI| Cell lengths [bohr]      1.09205402E+01  1.09205402E+01  5.66917840E+01
+ MD_INI| Cell lengths [ang]       5.77890100E+00  5.77890100E+00  3.00000000E+01
+ MD_INI| Cell angles [deg]        9.00000000E+01  9.00000000E+01  9.00000000E+01
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.744096175736736
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.743322778045953
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.742098633103323
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740574055534673
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738947958613508
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737441469410130
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736261467496869
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735561050788533
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735408464611292
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735775423367963
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736549172920093
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737563059058056
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738634087346222
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739595964131773
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740321151077016
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740731168433629
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740797940223372
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740539745833646
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740014319625277
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739310246915867
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738536715677742
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737811385645143
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737246570251360
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736934723433690
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736935114579575
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737264129267553
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737891327498161
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738742439229653
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739708954892050
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740662623257429
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.741472366637057
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.742021100870846
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.742220522558740
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.742022550760755
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.741426591310129
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740481959280756
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739284710812753
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737968318920085
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736688190761180
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735601254598202
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734843291719404
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734507950527582
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734631692745464
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735187979290918
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736091954789528
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737214361140773
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738401370642719
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739496096787398
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740358025289406
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740878037150493
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740988293637460
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740667387918615
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739941537127507
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738882254506008
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737600398656719
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736236115438529
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734944393685494
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.733876866459940
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.733161803643342
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.732885530085159
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.733079042536090
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.733712906016942
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734701629369401
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735916244907989
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737201896421545
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738396549797201
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739347891285031
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739927238012887
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740040996397017
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739641014558235
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738734789783999
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737394868596845
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735764536006825
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734054614623878
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.732525159613352
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.731447713283741
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.731050212609080
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.731456875007785
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.732644376966890
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734434894502590
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736532598570808
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738590279381255
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.740280882000890
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.741352243157716
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.741656534106929
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.741158080432813
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739927652357253
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738128956708981
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.735998231657017
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.733815185590668
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.731864907300546
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.730395163863585
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.729578083833896
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.729485957196427
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.730086698430064
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.731258047930943
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.732814404838799
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.734538372480480
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.736210339655647
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.737632250142175
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.738644697907968
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739138416997128
+
+ ENERGY| Total FORCE_EVAL ( FIST ) energy [hartree]           -0.739061851368300
+
+
+[... lines of the single steps left out: the energies of every tenth step are in the .ener file ...]
+
+ -------------------------------------------------------------------------------
+ 
+ CP2K version 2026.2 (Development Version), the CP2K developers group (2026).
+ CP2K is freely available from https://www.cp2k.org/ .
+ 
+ M. Iannuzzi, J. Wilhelm, F. Stein, A. Bussy, H. Elgabarty, D. Golze, A. Hehn, 
+ M. Graml, S. Marek, B. Sertcan Gökmen, C. Schran, H. Forbert, R. Z. 
+ Khaliullin, A. Kozhevnikov, M. Taillefumier, R. Meli, V. V. Rybkin, M. Brehm, 
+ R. Schade, O. Schütt, J. V. Pototschnig, H. Mirhosseini, A. Knüpfer, D. Marx, 
+ M. Krack, J. Hutter, T. D. Kühne.
+ J. Phys. Chem. B 130, 1237-1310 (2026).
+ The CP2K Program Package Made Simple.
+ https://doi.org/10.1021/acs.jpcb.5c05851
+
+ T. D. Kühne, M. Iannuzzi, M. Del Ben, V. V. Rybkin, P. Seewald, F. Stein, T. 
+ Laino, R. Z. Khaliullin, O. Schütt, F. Schiffmann, D. Golze, J. Wilhelm, S. 
+ Chulkov, M. H. Bani-Hashemian, V. Weber, U. Borstnik, M. Taillefumier, A. S. 
+ Jakobovits, A. Lazzaro, H. Pabst, T. Müller, R. Schade, M. Guidon, S. 
+ Andermatt, N. Holmberg, G. K. Schenter, A. Hehn, A. Bussy, F. Belleflamme, G. 
+ Tabacchi, A. Glöß, M. Lass, I. Bethune, C. J. Mundy, C. Plessl, M. Watkins, 
+ J. VandeVondele, M. Krack, J. Hutter.
+ J. Chem. Phys. 152, 194103 (2020).
+ CP2K: An electronic structure and molecular dynamics software package - 
+ Quickstep: Efficient and accurate electronic structure calculations.
+ https://doi.org/10.1063/5.0007045
+
+ O. Schuett, P. Messmer, J. Hutter, J. VandeVondele.
+ Electronic Structure Calculations on Graphics Processing Units, 173-190 (2016).
+ GPU-Accelerated Sparse Matrix-Matrix Multiplication for Linear Scaling Density 
+ Functional Theory.
+ https://doi.org/10.1002/9781118670712.ch8
+
+ U. Borstnik, J. VandeVondele, V. Weber, J. Hutter.
+ Parallel Comput. 40, 47-58 (2014).
+ Sparse matrix multiplication: The distributed block-compressed sparse row 
+ library.
+ https://doi.org/10.1016/j.parco.2014.03.012
+
+ S. Nose.
+ J. Chem. Phys. 81, 511-519 (1984).
+ A unified formulation of the constant temperature molecular dynamics methods.
+ https://doi.org/10.1063/1.447334
+
+ S. Nose.
+ Mol. Phys. 52, 255-268 (1984).
+ A molecular dynamics method for simulations in the canonical ensemble.
+ https://doi.org/10.1080/00268978400101201
+
+
+ -------------------------------------------------------------------------------
+ -                                                                             -
+ -                                T I M I N G                                  -
+ -                                                                             -
+ -------------------------------------------------------------------------------
+ SUBROUTINE                       CALLS  ASD         SELF TIME        TOTAL TIME
+                                MAXIMUM       AVERAGE  MAXIMUM  AVERAGE  MAXIMUM
+ CP2K                                 1  1.0    0.002    0.002  272.395  272.395
+ qs_mol_dyn_low                       1  2.0    9.245    9.245  272.391  272.391
+ velocity_verlet                2000000  3.0   38.166   38.166  201.017  201.017
+ fist_calc_energy_force         2000001  4.0    6.767    6.767  141.792  141.792
+ force_nonbond                  2000001  5.0  129.527  129.527  129.527  129.527
+ md_output                      2000000  3.0    1.168    1.168   55.818   55.818
+ md_write_output                2000001  4.0   32.641   32.641   52.844   52.844
+ write_trajectory               8000004  5.0   17.147   17.147   17.147   17.147
+ lnhc_particles                 4000000  4.0    5.179    5.179    5.531    5.531
+ -------------------------------------------------------------------------------
+
+ The number of warnings for this run is : 0
+ 
+ -------------------------------------------------------------------------------
+  **** **** ******  **  PROGRAM ENDED AT                 2026-12-22 18:47:52.864
+ ***** ** ***  *** **   PROGRAM RAN ON                                    login4
+ **    ****   ******    PROGRAM RAN BY                                  user
+ ***** **    ** ** **   PROGRAM PROCESS ID                                525243
+  **** **  *******  **  PROGRAM STOPPED IN /scratch/...
